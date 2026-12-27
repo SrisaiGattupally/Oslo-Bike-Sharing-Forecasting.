@@ -1,0 +1,17 @@
+{
+  "signature": "30c1629798758b316a986a79ac554e9d52e0aeea8901b39a1553ac30e4122c87",
+  "metrics": {
+    "model": "random_forest",
+    "candidate": "R06",
+    "months": 1,
+    "train_rows": 186744,
+    "first_fit_s": 321.31308199999967,
+    "first_predict_s": 9.967567800000324,
+    "MAE": 0.5853640532088039,
+    "RMSE": 0.982023826151773,
+    "station_MAE": 0.5853640532088038,
+    "MASE": 0.77901731559575,
+    "test_rows": 366962,
+    "MASE_stations": 251
+  }
+}

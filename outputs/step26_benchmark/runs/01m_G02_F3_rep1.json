@@ -1,0 +1,19 @@
+{
+  "config": "01m_G02_F3",
+  "candidate": "G02",
+  "months": 1,
+  "feature_set": "F3",
+  "train_rows": 186744,
+  "expected_mae": 0.597846952124727,
+  "model_signature": "e75b372b457cdb464e851ba222c4d8431ce8fd64e4cddf2c3e21450591f8a6e3",
+  "fit_s": 6.914880700001959,
+  "predict_s": 4.921907199997804,
+  "fit_peak_mib": 294.9453125,
+  "predict_peak_mib": 350.5,
+  "peak_mib": 350.5,
+  "benchmark_mae": 0.597846952124727,
+  "test_rows": 366962,
+  "repeat": 1,
+  "protocol": "41930c699b85433bba88f67ce8d24fea56cde2edd89835a2d45e7f499bbadb1a",
+  "completed_utc": "2026-12-17T19:52:39.514487+00:00"
+}

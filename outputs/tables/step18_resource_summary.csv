@@ -1,0 +1,4 @@
+model,repeats,median_fit_seconds,median_predict_seconds,maximum_fit_rss_mib,maximum_predict_rss_mib,model_file_mib,all_refits_match,all_reloads_match,all_checks_pass,maximum_process_rss_mib
+hist_gradient_boosting,3,6.518124800059013,2.1326122999889776,275.7734375,288.859375,0.1942729949951172,True,True,True,288.859375
+poisson,3,0.6958344000158831,0.32431569998152554,322.31640625,315.03515625,0.004996299743652344,True,True,True,322.31640625
+random_forest,3,30.42026249994524,3.0246197999222204,297.0,293.69921875,1.0178546905517578,True,True,True,297.0

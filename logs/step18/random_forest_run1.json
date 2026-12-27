@@ -1,0 +1,23 @@
+{
+  "fit_peak_rss_mib": 297.0,
+  "fit_samples": 1579,
+  "fit_seconds": 26.42934679996688,
+  "fit_start_rss_mib": 215.1328125,
+  "maximum_refit_difference": 0.0,
+  "maximum_reload_difference": 0.0,
+  "model": "random_forest",
+  "model_file_mib": 1.0178546905517578,
+  "plan_sha256": "244aca6144fae04d912de1ce7a39a06fb5e0267725dc5e55af7d0b90611f3131",
+  "predict_peak_rss_mib": 285.65234375,
+  "predict_samples": 175,
+  "predict_seconds": 3.0246197999222204,
+  "predict_start_rss_mib": 224.53125,
+  "prediction_rows": 182880,
+  "refit_matches": true,
+  "reload_matches": true,
+  "repeat": 1,
+  "review_warnings": "",
+  "status": "PASS",
+  "training_rows": 188976,
+  "warnings": ""
+}

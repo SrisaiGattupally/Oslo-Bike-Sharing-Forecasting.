@@ -1,0 +1,6 @@
+Check,Count
+Pre-test calendar days,367
+Days with no recorded trips (review),0
+Stations with recorded departures,274
+Stations with multiple names/coordinates (review),33
+Stations with an internal gap of 7+ days (review),29

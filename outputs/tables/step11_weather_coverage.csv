@@ -1,0 +1,43 @@
+month,period,variable,expected_hours,missing_hours,coverage_percent
+2024-04,Pre-test,temperature_c,720,0,100.0
+2024-04,Pre-test,precipitation_mm,720,0,100.0
+2024-04,Pre-test,wind_speed_ms,720,0,100.0
+2024-05,Pre-test,temperature_c,744,0,100.0
+2024-05,Pre-test,precipitation_mm,744,0,100.0
+2024-05,Pre-test,wind_speed_ms,744,0,100.0
+2024-06,Pre-test,temperature_c,720,0,100.0
+2024-06,Pre-test,precipitation_mm,720,0,100.0
+2024-06,Pre-test,wind_speed_ms,720,0,100.0
+2024-07,Pre-test,temperature_c,744,0,100.0
+2024-07,Pre-test,precipitation_mm,744,0,100.0
+2024-07,Pre-test,wind_speed_ms,744,1,99.86559139784946
+2024-08,Pre-test,temperature_c,744,0,100.0
+2024-08,Pre-test,precipitation_mm,744,0,100.0
+2024-08,Pre-test,wind_speed_ms,744,0,100.0
+2024-09,Pre-test,temperature_c,720,0,100.0
+2024-09,Pre-test,precipitation_mm,720,0,100.0
+2024-09,Pre-test,wind_speed_ms,720,0,100.0
+2024-10,Pre-test,temperature_c,745,0,100.0
+2024-10,Pre-test,precipitation_mm,745,0,100.0
+2024-10,Pre-test,wind_speed_ms,745,0,100.0
+2025-04,Pre-test,temperature_c,720,0,100.0
+2025-04,Pre-test,precipitation_mm,720,0,100.0
+2025-04,Pre-test,wind_speed_ms,720,0,100.0
+2025-05,Pre-test,temperature_c,744,0,100.0
+2025-05,Pre-test,precipitation_mm,744,0,100.0
+2025-05,Pre-test,wind_speed_ms,744,0,100.0
+2025-06,Pre-test,temperature_c,720,1,99.86111111111111
+2025-06,Pre-test,precipitation_mm,720,0,100.0
+2025-06,Pre-test,wind_speed_ms,720,1,99.86111111111111
+2025-07,Pre-test,temperature_c,744,0,100.0
+2025-07,Pre-test,precipitation_mm,744,0,100.0
+2025-07,Pre-test,wind_speed_ms,744,0,100.0
+2025-08,Pre-test,temperature_c,744,0,100.0
+2025-08,Pre-test,precipitation_mm,744,0,100.0
+2025-08,Pre-test,wind_speed_ms,744,0,100.0
+2025-09,Final test,temperature_c,720,0,100.0
+2025-09,Final test,precipitation_mm,720,0,100.0
+2025-09,Final test,wind_speed_ms,720,1,99.86111111111111
+2025-10,Final test,temperature_c,745,0,100.0
+2025-10,Final test,precipitation_mm,745,0,100.0
+2025-10,Final test,wind_speed_ms,745,0,100.0

@@ -1,0 +1,13 @@
+feature_group,model,check_split,training_rows,preview_rows,output_columns,format,unseen_preview_categories,status
+F0,poisson,2025-06_01m,188976,256,4,dense,{},PASS
+F0,random_forest,2025-06_01m,188976,256,4,dense,{},PASS
+F0,hist_gradient_boosting,2025-06_01m,188976,256,4,dense,{},PASS
+F1,poisson,2025-06_01m,188976,256,38,sparse,"{""month"": 256}",PASS
+F1,random_forest,2025-06_01m,188976,256,38,sparse,"{""month"": 256}",PASS
+F1,hist_gradient_boosting,2025-06_01m,188976,256,9,dense,"{""month"": 256}",PASS
+F2,poisson,2025-06_01m,188976,256,41,sparse,"{""month"": 256}",PASS
+F2,random_forest,2025-06_01m,188976,256,41,sparse,"{""month"": 256}",PASS
+F2,hist_gradient_boosting,2025-06_01m,188976,256,12,dense,"{""month"": 256}",PASS
+F3,poisson,2025-06_01m,188976,256,297,sparse,"{""month"": 256}",PASS
+F3,random_forest,2025-06_01m,188976,256,297,sparse,"{""month"": 256}",PASS
+F3,hist_gradient_boosting,2025-06_01m,188976,256,15,dense,"{""month"": 256}",PASS

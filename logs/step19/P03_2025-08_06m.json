@@ -1,0 +1,32 @@
+{
+  "files": {
+    "models/step19/P03_2025-08_06m.joblib": "750397979a5320724534cb1cfc148558535f6fbf774212dbe6066cf19aaac664",
+    "outputs/predictions/step19/P03_2025-08_06m.parquet": "aa0f2d76a5ee2aaa8d082499e50b1325c7f1fc878282eda1f183a6281db27355"
+  },
+  "identity": {
+    "candidate_id": "P03",
+    "input_sha256": "848ceabab33f147fd06e9b8feb4d48d5",
+    "plan_sha256": "15991dc2a51895fc78c9ade974cfe2896f4d526d89ba4e3bdcb069aa1c66f208",
+    "split_id": "2025-08_06m"
+  },
+  "row": {
+    "MAE": 0.852087447024524,
+    "MASE": 1.1417118363228,
+    "MASE_excluded_stations": 0,
+    "MASE_stations": 253,
+    "RMSE": 1.7677159049700555,
+    "candidate_id": "P03",
+    "feature_group": "F3",
+    "final_test_rows_scored": 0,
+    "fit_seconds": 9.007231399999,
+    "model": "poisson",
+    "predict_seconds": 0.2872632000071462,
+    "split_id": "2025-08_06m",
+    "status": "PASS",
+    "training_history_months": 6,
+    "training_rows": 1068166,
+    "validation_month": "2025-08",
+    "validation_rows": 188232,
+    "warnings": ""
+  }
+}

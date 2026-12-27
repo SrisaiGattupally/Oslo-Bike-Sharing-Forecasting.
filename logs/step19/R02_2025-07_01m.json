@@ -1,0 +1,32 @@
+{
+  "files": {
+    "models/step19/R02_2025-07_01m.joblib": "38c3a1eb223c2ab9df82a898c2f5f1d957e9f6a6f0095b0f158dac379e75a5c4",
+    "outputs/predictions/step19/R02_2025-07_01m.parquet": "fde157fb4e6849404e16b03fa817d7a99aba8c466c8a5b0ce1e9644984c4993f"
+  },
+  "identity": {
+    "candidate_id": "R02",
+    "input_sha256": "79764817ec07098e98437cc518d543bc",
+    "plan_sha256": "15991dc2a51895fc78c9ade974cfe2896f4d526d89ba4e3bdcb069aa1c66f208",
+    "split_id": "2025-07_01m"
+  },
+  "row": {
+    "MAE": 0.7677746631162504,
+    "MASE": 1.080891253117571,
+    "MASE_excluded_stations": 0,
+    "MASE_stations": 253,
+    "RMSE": 1.127045002712471,
+    "candidate_id": "R02",
+    "feature_group": "F3",
+    "final_test_rows_scored": 0,
+    "fit_seconds": 50.00455769999826,
+    "model": "random_forest",
+    "predict_seconds": 1.8204015000010259,
+    "split_id": "2025-07_01m",
+    "status": "PASS",
+    "training_history_months": 1,
+    "training_rows": 182160,
+    "validation_month": "2025-07",
+    "validation_rows": 188232,
+    "warnings": ""
+  }
+}

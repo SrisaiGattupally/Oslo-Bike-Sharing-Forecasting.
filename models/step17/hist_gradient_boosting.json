@@ -1,0 +1,72 @@
+{
+  "checks": {
+    "encoded_columns": 15,
+    "feature_group": "F3",
+    "final_test_rows_scored": 0,
+    "fit_seconds": 4.826911500073038,
+    "iterations_or_trees": 100,
+    "model": "hist_gradient_boosting",
+    "predict_seconds": 1.8064271000912413,
+    "split_id": "2025-06_01m",
+    "status": "PASS",
+    "training_rows": 188976,
+    "validation_rows": 182880,
+    "warnings": ""
+  },
+  "files": {
+    "models/step17/hist_gradient_boosting.joblib": "4287cb2ac3130813be4df20b262efc7fa2122b2b34c16de6a290daf42c2db7c2",
+    "outputs/predictions/step17_hist_gradient_boosting_2025-06_01m_F3.parquet": "8aaa962164dfad7bd10600529b78bf5c65c45012dc1aedbe7ac8010d42a2c0c5"
+  },
+  "policy": {
+    "feature_group": "F3",
+    "parameters": {
+      "categorical_features": [
+        11,
+        12,
+        13,
+        14
+      ],
+      "early_stopping": false,
+      "interaction_cst": null,
+      "l2_regularization": 1.0,
+      "learning_rate": 0.1,
+      "loss": "poisson",
+      "max_bins": 255,
+      "max_depth": null,
+      "max_features": 1.0,
+      "max_iter": 100,
+      "max_leaf_nodes": 31,
+      "min_samples_leaf": 20,
+      "monotonic_cst": null,
+      "n_iter_no_change": 10,
+      "quantile": null,
+      "random_state": 42,
+      "scoring": "loss",
+      "tol": 1e-07,
+      "validation_fraction": 0.1,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "purpose": "Initial model check; settings are provisional, not the final tuning selection",
+    "software": {
+      "joblib": "1.6.0",
+      "numpy": "2.5.4",
+      "pandas": "3.0.6",
+      "scipy": "1.18.1",
+      "sklearn": "1.9.1"
+    },
+    "split_id": "2025-06_01m",
+    "step16_sha256": "b641635b264a26daed1f9f411116773cf5cd95e8075a7b4d463fcf1f163c27fb",
+    "templates_sha256": "e604dfba3ec0f77cda8c2aafbbaf875aaff086d1d975eba36e047e4b4b920eac",
+    "threads": 1,
+    "version": "step17_v1"
+  },
+  "scores": {
+    "MAE": 0.6625786011566928,
+    "MASE": 0.8835227378810281,
+    "MASE_excluded_stations": 0,
+    "MASE_stations": 254,
+    "RMSE": 1.1168938843429044,
+    "model": "hist_gradient_boosting"
+  }
+}

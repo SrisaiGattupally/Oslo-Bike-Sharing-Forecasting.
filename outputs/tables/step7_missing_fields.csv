@@ -1,0 +1,14 @@
+Field,Pre-test,Final test
+started_at,0,0
+ended_at,0,0
+duration,0,0
+start_station_id,0,0
+start_station_name,0,0
+start_station_description,4,38
+start_station_latitude,0,0
+start_station_longitude,0,0
+end_station_id,0,0
+end_station_name,0,0
+end_station_description,4,38
+end_station_latitude,0,0
+end_station_longitude,0,0

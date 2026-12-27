@@ -1,0 +1,275 @@
+station_id,station_name,months_with_trips,pretest_trips,recent_trips,selected
+1009,Borgenveien,12,1786,46,True
+1023,Professor Aschehougs plass,12,7869,163,True
+1101,Stortingstunnelen,12,1951,44,True
+1755,Aker Brygge 1 mot Nasjonalmuseet,12,7717,175,True
+1919,Kværnerveien,12,1341,23,True
+2270,Lørenporten,12,3348,74,True
+2280,Klingenberggata,12,4500,90,True
+2304,Hedmarksgata,12,4012,78,True
+2305,Hesselbergs Gate,12,6191,124,True
+2306,Økern Portal,12,2757,63,True
+2307,Domus Athletica,12,4300,103,True
+2308,Gunerius,12,6351,138,True
+2309,Ulven Torg,6,1318,0,False
+2315,Rostockgata,12,12690,186,True
+2328,The Hub,12,10697,258,True
+2329,Via Vika,12,2974,55,True
+2330,Stjerneplassen,12,7243,121,True
+2332,Krohgstøtten hospital,8,223,6,False
+2333,Akerselvallmenningen,12,9867,174,True
+2334,Nybrua holdeplass,12,3136,48,True
+2337,Universitetsgata,12,7058,112,True
+2339,Elgsletta,12,6058,170,True
+2340,Tiedemannsparken,12,4918,64,True
+2347,Huk 2,12,5925,48,True
+2349,Maritimt Museum,12,3935,76,True
+2350,Blindern T-Bane,12,2911,101,True
+2351,Sogn Studentby,12,3206,56,True
+2355,Økern T-bane,12,1754,38,True
+2357,Aker Brygge 2 mot Rådhusplassen,12,11897,253,True
+2358,Aker Brygge 3 mot Fergene,12,12223,254,True
+3725,Vestre Aker Kirke,12,3291,0,False
+377,Tøyenparken,12,4101,91,True
+378,Colosseum Kino,8,2870,0,False
+380,Bentsebrugata,12,11083,237,True
+381,Grønlands torg,12,8526,133,True
+382,Stensgata,12,4427,79,True
+383,Arkitekt Rivertz Plass,12,9324,255,True
+384,Vår Frelsers gravlund,12,13894,349,True
+387,Studenterlunden,12,5464,114,True
+388,Skovveien,9,4062,121,False
+389,Pilestredet Studenthus,12,2865,93,True
+390,Saga Kino,12,6919,142,True
+391,Colletts gate 31,8,2677,95,False
+392,Sjøsiden 2 ved fontenen,12,5868,115,True
+393,Hans Nielsen Hauges plass,12,9242,115,True
+394,Bjølsen Studentby,12,11055,230,True
+395,Frogner Tennisklubb,12,5545,99,True
+396,Kirkeristen,12,16852,340,True
+397,Storo Storsenter,12,11008,0,False
+398,Ringnes Park,12,18341,357,True
+399,Uelands gate,12,5633,174,True
+400,OsloMet,12,6851,127,True
+401,Lille Schous plass,12,4336,93,True
+402,Lørenveien,12,7728,149,True
+403,Parkveien,12,6807,114,True
+404,Oslo Handelsgymnasium,12,7156,122,True
+405,Frognerbadet,12,4455,85,True
+406,Carl Berners plass sør,12,8414,146,True
+407,Sagene bussholdeplass,12,7691,158,True
+408,Tøyen skole,12,17811,396,True
+409,John Colletts plass,12,5835,152,True
+410,Landstads gate,12,8454,177,True
+411,Hasle Torg,12,2849,45,True
+412,Jakob kirke,12,11514,196,True
+413,Majorstuen,12,11358,182,True
+414,Kontraskjæret,12,5363,98,True
+415,Sinsenveien,12,3964,84,True
+416,Tannlegehøyskolen,12,2838,72,True
+417,Uranienborgparken,12,4749,129,True
+418,Norsk Folkemuseum,12,6147,106,True
+420,Bjølsendumpa,12,7671,186,True
+421,Alexander Kiellands Plass,12,21398,452,True
+422,St. Hanshaugen,12,6088,143,True
+423,Schous plass,12,10796,207,True
+424,Birkelunden,12,13464,288,True
+425,Adamstuen,12,3466,65,True
+426,Gimle Kino,10,7136,152,False
+427,Briskeby,12,5350,78,True
+428,Olav Kyrres plass,12,3322,51,True
+429,Thune,12,2935,66,True
+430,Spikersuppa Vest,12,6031,124,True
+431,Chr. Michelsens Gate,12,5603,122,True
+432,St. Hanshaugen park sør,12,5057,70,True
+433,Ila,12,3923,58,True
+434,Lindern,12,10301,234,True
+435,Fram-gården,12,5864,139,True
+436,Vestkanttorvet,12,6277,161,True
+437,Sentrum Scene,12,6694,156,True
+438,BI Nydalen,12,11536,324,True
+439,Mølleparken,12,10348,197,True
+440,Lakkegata,12,6833,169,True
+441,Vippetangen øst,12,3643,68,True
+442,Vulkan,12,9596,219,True
+443,Sjøsiden 1 ved trappen,12,16022,332,True
+444,AHO,12,12423,256,True
+445,Sjølyst,12,2569,58,True
+446,Bislett Stadion,12,13625,289,True
+447,Kværnerbyen,12,12125,218,True
+448,Oslo Plaza,8,3881,0,False
+449,Ruseløkkgården,12,5678,114,True
+450,Elisenberg,12,5847,84,True
+451,Suhms gate,12,4697,81,True
+452,Vippetangen vest,12,8420,160,True
+453,Frogner Stadion,12,7989,181,True
+454,Furulund,12,1053,16,True
+455,Sofienbergparken sør,12,8192,141,True
+4552,Bryn Brannstasjon,12,1311,40,True
+456,Frognerstranda,12,8322,167,True
+457,Trondheimsveien,12,5859,100,True
+458,Jenny Braatens Plass,12,6650,120,True
+459,Valkyrieplassen,12,4751,105,True
+460,Botanisk Hage sør,12,13860,201,True
+461,Vålerenga,12,4038,86,True
+462,Stensparken,12,6271,144,True
+463,Schous plass trikkestopp,12,8454,186,True
+464,Sukkerbiten,12,16443,261,True
+465,Bjørvika,12,8824,205,True
+466,Ullevålsalléen,12,1277,46,True
+468,Skillebekk,12,8095,173,True
+4683,Valle Vision,12,2033,76,True
+469,Studentparlamentet,12,4723,138,True
+470,St. Hanshaugen park nord,10,1665,42,False
+471,Marienlyst,1,28,0,False
+472,Arendalsgata,12,6161,178,True
+473,Majorstuveien,7,2994,0,False
+474,Blindern studentparkering,12,4289,87,True
+475,Hausmanns bru,12,3184,88,True
+476,Edvard Storms gate,12,7255,118,True
+478,Jernbanetorget,12,10871,168,True
+479,Tjuvholmen,12,13941,248,True
+480,Helga Helgesens plass,12,18279,420,True
+481,Rådhusgata,12,5466,117,True
+482,Nydalen,12,2658,19,True
+483,Hausmanns gate,12,3689,69,True
+484,Karenslyst allé,12,7405,120,True
+485,Sommerfrydhagen,12,12697,322,True
+486,Blindern Studenthus,12,5012,130,True
+487,Carl Berners plass nord,12,6414,143,True
+488,Torshovparken vest,12,6190,168,True
+489,Torggata,12,17247,380,True
+491,Brugata,12,4112,97,True
+493,Sofienbergparken nordvest,12,12334,260,True
+495,Vaterlandsparken,12,6468,164,True
+496,Fysikkbygningen,12,5440,127,True
+497,Sirkustomta,12,4620,57,True
+498,HasleLinje,12,1672,42,True
+499,Bjerregaards gate,12,9070,186,True
+500,Anker Hotel,12,6511,130,True
+501,Krebs' gate,12,5958,93,True
+503,Fagerheimgata,12,12752,333,True
+505,Marienlystparken,12,5931,95,True
+506,Botanisk Hage vest,12,5141,75,True
+507,Jens Bjelkes Gate,12,13849,297,True
+509,Kjeld Stubs gate,12,2541,28,True
+511,Henrik Ibsens gate,12,9099,188,True
+5113,Leirfallsgata,9,5498,162,False
+512,Ensjø T-bane,12,7882,152,True
+513,Bøkkerveien,12,2856,80,True
+514,Sofienberggata,12,7547,143,True
+516,Finnmarksgata,12,4054,74,True
+517,Tåsenløkka,12,3243,37,True
+518,Schwensens gate,8,1734,72,False
+519,Thomas Heftyes plass,12,7376,190,True
+521,Jess Carlsens gate,12,10585,236,True
+5217,Egertorget,8,4243,132,False
+522,Mandalls gate,12,5151,104,True
+5220,Blindern vgs,8,831,17,False
+523,Tøyenbekken,12,4522,97,True
+524,Volvat,12,3213,101,True
+525,Myraløkka Øst,12,5903,91,True
+526,Lille Grensen,12,9868,189,True
+527,Biskop Gunnerus' gate,12,2798,53,True
+528,Nedre Slottsgate,12,5565,94,True
+529,Friggfeltet,12,2853,118,True
+530,Holbergs plass,12,6093,98,True
+531,Monolittveien,12,2000,46,True
+532,Brynseng T-bane,12,2355,58,True
+533,Sørvest for Slottsparken,12,2639,54,True
+534,Filipstadveien,12,7044,135,True
+535,Uranienborgveien,12,6479,144,True
+536,Diakonhjemmet,10,1139,38,False
+537,St. Olavs gate,8,6553,184,False
+540,Lilleborgbanen,12,8295,165,True
+541,Langkaia,12,3672,83,True
+542,Grünerhagen Nord,12,7548,147,True
+5424,Makrellbekken T,5,593,28,False
+543,Fyrstikktorget,12,4405,80,True
+5431,NRK,5,1559,95,False
+545,Arkaden Sør,12,1928,42,True
+547,Skippergata,12,4414,100,True
+548,Colbjørnsens gate,12,4494,97,True
+550,Thereses gate,12,1605,35,True
+551,Olaf Ryes plass,12,18217,370,True
+552,Trelastgata,12,2880,53,True
+554,Tåsen Senter,12,3667,85,True
+555,Griffenfeldts gate,12,3519,71,True
+556,Pilestredet,12,3663,52,True
+558,Dokkveien,12,8644,138,True
+559,Hoffsveien,12,3695,59,True
+560,Gaustad T-bane,12,705,7,True
+561,Kirkeveien,12,5236,186,True
+562,Slottsparken Øst,12,7154,156,True
+563,Huitfeldts gate,12,7566,115,True
+564,Oscars gate,12,9009,150,True
+565,Mailundveien,12,1363,25,True
+566,Hoff terrasse holdeplass,12,3101,73,True
+567,Forskningsveien,12,5985,170,True
+568,Frognerveien,12,5016,103,True
+569,Botanisk hage sør-vest,12,4156,120,True
+570,Frøen T-bane,12,1340,14,True
+571,Over Rådhusgata,12,6131,102,True
+572,Skøyen,12,7033,132,True
+573,Tordenskiolds gate,12,1732,32,True
+574,Annette Thommessens Plass,12,5991,124,True
+575,Sognsveien,12,5508,142,True
+576,Dronningens gate,12,2420,59,True
+577,Arkaden Nord,12,2520,33,True
+578,Hallings gate,12,5671,135,True
+579,Bogstadveien,12,8958,175,True
+580,Georg Morgenstiernes hus,12,7279,151,True
+581,Jordalgata,12,7265,185,True
+582,Stavangergata,12,12132,290,True
+583,Galgeberg,12,7988,170,True
+584,Henrik Wergelands allé,12,8993,184,True
+585,Nordre gate,12,5027,93,True
+586,Københavngata busstopp,12,6810,173,True
+587,Riddervoldplass,12,3375,87,True
+588,Meltzers gate,12,2280,56,True
+589,Huk 1,12,4516,34,True
+590,Majorstua skole,12,11866,288,True
+591,Grenseveien,12,3002,57,True
+592,Badebakken,12,4393,57,True
+593,Bjølsen mølle,12,8339,235,True
+594,Kampen park Øst,12,5118,143,True
+595,Skarpsnoparken,12,1958,37,True
+596,Idioten,12,4959,97,True
+597,Fredensborg,12,10839,228,True
+598,Sofienbergparken nord,12,10642,197,True
+599,Paléhaven,12,5333,93,True
+600,Dyvekes bru,12,7960,160,True
+601,Rolf Wickstrøms vei,12,1313,37,True
+602,Jarlsborgveien,12,739,12,True
+603,Frogner plass,12,7730,170,True
+605,Økernveien,11,2899,98,False
+607,Marcus Thranes gate,12,16262,417,True
+608,Colletts gate,12,3439,118,True
+609,Fred Olsens gate,12,5296,108,True
+610,Sotahjørnet,12,5725,146,True
+611,Bankplassen,12,7191,120,True
+612,Ensjøveien,12,4061,134,True
+613,Schives gate,12,4507,89,True
+614,Sinsen T-bane,12,6099,123,True
+615,Munkedamsveien,12,2336,56,True
+616,Salt,12,5728,102,True
+617,Bjerregaardsgate Øst,12,6323,136,True
+618,Bak Niels Treschows hus sør,12,4032,78,True
+619,Bak Niels Treschows hus nord,12,4521,97,True
+620,Bislettgata,12,12623,316,True
+621,Torshovdalen øst,12,4514,78,True
+622,Pilestredet 63,12,4175,95,True
+623,7. juni-plassen,11,6500,188,False
+624,Dælenenggata,12,5945,101,True
+625,Spikersuppa Øst,12,5487,133,True
+626,Drammensveien,12,2638,51,True
+627,Skøyen Stasjon,12,1465,47,True
+735,Oslo Hospital,12,8585,195,True
+737,Munkegata,11,9357,0,False
+738,Lodalen busstopp,12,3106,71,True
+742,Hasle,12,5834,154,True
+744,Hallénparken,12,4912,104,True
+746,Bygdøy allé,12,2491,36,True
+748,Hydroparken,12,4269,88,True
+787,Kirkegata 15,12,5613,109,True
+970,Enerhaugen,12,5454,108,True

@@ -1,0 +1,361 @@
+{
+  "cohort_file": "outputs/tables/step13_station_cohorts.csv",
+  "cohort_rule": "Recompute at each origin from earlier records; share across histories, features and models at that origin",
+  "database_file": "database/oslo_bike_thesis.duckdb",
+  "evaluation_rule": "One-hour-ahead predictions issued sequentially; parameters fixed throughout each evaluation period",
+  "fit_row_rule": "Select listed training_months using Oslo-local hour labels and the origin's eligible stations; no later target rows",
+  "lag_context_rule": "Earlier available observations may provide feature context outside a fitting window; use exact timestamps and never bridge winter by row position",
+  "local_timezone": "Europe/Oslo",
+  "past_observation_rule": "Earlier observed trips may supply later lag features, including earlier evaluation hours; no evaluation-label refitting or tuning",
+  "preparation_policy_sha256": "0c5e679ede1c1e44e10557d1becc89c9c4f77dbe95392c0e8f68755f1dd0e049",
+  "row_count_note": "Calendar-grid sizes only; usable rows and any feature warm-up exclusions are decided and recorded in later steps",
+  "selected_months": [
+    "2024-04",
+    "2024-05",
+    "2024-06",
+    "2024-07",
+    "2024-08",
+    "2024-09",
+    "2024-10",
+    "2025-04",
+    "2025-05",
+    "2025-06",
+    "2025-07",
+    "2025-08",
+    "2025-09",
+    "2025-10"
+  ],
+  "source_record": [
+    "c9470984addcafdcdf71e6a57727eb4eefc7444b09e66725206365818b11c567",
+    "exact_original_fields_v1"
+  ],
+  "source_view": "prepared.hourly_weather_all",
+  "splits": [
+    {
+      "cohort_id": "2025-06",
+      "eligible_stations": 254,
+      "evaluation_calendar_hours_per_station": 720,
+      "evaluation_months": [
+        "2025-06"
+      ],
+      "evaluation_rows_before_feature_checks": 182880,
+      "forecast_end_local_exclusive": "2025-07-01T00:00:00+02:00",
+      "forecast_end_utc_exclusive": "2025-06-30T22:00:00+00:00",
+      "forecast_start_local": "2025-06-01T00:00:00+02:00",
+      "forecast_start_utc": "2025-05-31T22:00:00+00:00",
+      "purpose": "Validation",
+      "split_id": "2025-06_01m",
+      "training_calendar_hours_per_station": 744,
+      "training_history_months": 1,
+      "training_months": [
+        "2025-05"
+      ],
+      "training_rows_before_feature_checks": 188976
+    },
+    {
+      "cohort_id": "2025-06",
+      "eligible_stations": 254,
+      "evaluation_calendar_hours_per_station": 720,
+      "evaluation_months": [
+        "2025-06"
+      ],
+      "evaluation_rows_before_feature_checks": 182880,
+      "forecast_end_local_exclusive": "2025-07-01T00:00:00+02:00",
+      "forecast_end_utc_exclusive": "2025-06-30T22:00:00+00:00",
+      "forecast_start_local": "2025-06-01T00:00:00+02:00",
+      "forecast_start_utc": "2025-05-31T22:00:00+00:00",
+      "purpose": "Validation",
+      "split_id": "2025-06_03m",
+      "training_calendar_hours_per_station": 2209,
+      "training_history_months": 3,
+      "training_months": [
+        "2024-10",
+        "2025-04",
+        "2025-05"
+      ],
+      "training_rows_before_feature_checks": 561086
+    },
+    {
+      "cohort_id": "2025-06",
+      "eligible_stations": 254,
+      "evaluation_calendar_hours_per_station": 720,
+      "evaluation_months": [
+        "2025-06"
+      ],
+      "evaluation_rows_before_feature_checks": 182880,
+      "forecast_end_local_exclusive": "2025-07-01T00:00:00+02:00",
+      "forecast_end_utc_exclusive": "2025-06-30T22:00:00+00:00",
+      "forecast_start_local": "2025-06-01T00:00:00+02:00",
+      "forecast_start_utc": "2025-05-31T22:00:00+00:00",
+      "purpose": "Validation",
+      "split_id": "2025-06_06m",
+      "training_calendar_hours_per_station": 4417,
+      "training_history_months": 6,
+      "training_months": [
+        "2024-07",
+        "2024-08",
+        "2024-09",
+        "2024-10",
+        "2025-04",
+        "2025-05"
+      ],
+      "training_rows_before_feature_checks": 1121918
+    },
+    {
+      "cohort_id": "2025-07",
+      "eligible_stations": 253,
+      "evaluation_calendar_hours_per_station": 744,
+      "evaluation_months": [
+        "2025-07"
+      ],
+      "evaluation_rows_before_feature_checks": 188232,
+      "forecast_end_local_exclusive": "2025-08-01T00:00:00+02:00",
+      "forecast_end_utc_exclusive": "2025-07-31T22:00:00+00:00",
+      "forecast_start_local": "2025-07-01T00:00:00+02:00",
+      "forecast_start_utc": "2025-06-30T22:00:00+00:00",
+      "purpose": "Validation",
+      "split_id": "2025-07_01m",
+      "training_calendar_hours_per_station": 720,
+      "training_history_months": 1,
+      "training_months": [
+        "2025-06"
+      ],
+      "training_rows_before_feature_checks": 182160
+    },
+    {
+      "cohort_id": "2025-07",
+      "eligible_stations": 253,
+      "evaluation_calendar_hours_per_station": 744,
+      "evaluation_months": [
+        "2025-07"
+      ],
+      "evaluation_rows_before_feature_checks": 188232,
+      "forecast_end_local_exclusive": "2025-08-01T00:00:00+02:00",
+      "forecast_end_utc_exclusive": "2025-07-31T22:00:00+00:00",
+      "forecast_start_local": "2025-07-01T00:00:00+02:00",
+      "forecast_start_utc": "2025-06-30T22:00:00+00:00",
+      "purpose": "Validation",
+      "split_id": "2025-07_03m",
+      "training_calendar_hours_per_station": 2184,
+      "training_history_months": 3,
+      "training_months": [
+        "2025-04",
+        "2025-05",
+        "2025-06"
+      ],
+      "training_rows_before_feature_checks": 552552
+    },
+    {
+      "cohort_id": "2025-07",
+      "eligible_stations": 253,
+      "evaluation_calendar_hours_per_station": 744,
+      "evaluation_months": [
+        "2025-07"
+      ],
+      "evaluation_rows_before_feature_checks": 188232,
+      "forecast_end_local_exclusive": "2025-08-01T00:00:00+02:00",
+      "forecast_end_utc_exclusive": "2025-07-31T22:00:00+00:00",
+      "forecast_start_local": "2025-07-01T00:00:00+02:00",
+      "forecast_start_utc": "2025-06-30T22:00:00+00:00",
+      "purpose": "Validation",
+      "split_id": "2025-07_06m",
+      "training_calendar_hours_per_station": 4393,
+      "training_history_months": 6,
+      "training_months": [
+        "2024-08",
+        "2024-09",
+        "2024-10",
+        "2025-04",
+        "2025-05",
+        "2025-06"
+      ],
+      "training_rows_before_feature_checks": 1111429
+    },
+    {
+      "cohort_id": "2025-08",
+      "eligible_stations": 253,
+      "evaluation_calendar_hours_per_station": 744,
+      "evaluation_months": [
+        "2025-08"
+      ],
+      "evaluation_rows_before_feature_checks": 188232,
+      "forecast_end_local_exclusive": "2025-09-01T00:00:00+02:00",
+      "forecast_end_utc_exclusive": "2025-08-31T22:00:00+00:00",
+      "forecast_start_local": "2025-08-01T00:00:00+02:00",
+      "forecast_start_utc": "2025-07-31T22:00:00+00:00",
+      "purpose": "Validation",
+      "split_id": "2025-08_01m",
+      "training_calendar_hours_per_station": 744,
+      "training_history_months": 1,
+      "training_months": [
+        "2025-07"
+      ],
+      "training_rows_before_feature_checks": 188232
+    },
+    {
+      "cohort_id": "2025-08",
+      "eligible_stations": 253,
+      "evaluation_calendar_hours_per_station": 744,
+      "evaluation_months": [
+        "2025-08"
+      ],
+      "evaluation_rows_before_feature_checks": 188232,
+      "forecast_end_local_exclusive": "2025-09-01T00:00:00+02:00",
+      "forecast_end_utc_exclusive": "2025-08-31T22:00:00+00:00",
+      "forecast_start_local": "2025-08-01T00:00:00+02:00",
+      "forecast_start_utc": "2025-07-31T22:00:00+00:00",
+      "purpose": "Validation",
+      "split_id": "2025-08_03m",
+      "training_calendar_hours_per_station": 2208,
+      "training_history_months": 3,
+      "training_months": [
+        "2025-05",
+        "2025-06",
+        "2025-07"
+      ],
+      "training_rows_before_feature_checks": 558624
+    },
+    {
+      "cohort_id": "2025-08",
+      "eligible_stations": 253,
+      "evaluation_calendar_hours_per_station": 744,
+      "evaluation_months": [
+        "2025-08"
+      ],
+      "evaluation_rows_before_feature_checks": 188232,
+      "forecast_end_local_exclusive": "2025-09-01T00:00:00+02:00",
+      "forecast_end_utc_exclusive": "2025-08-31T22:00:00+00:00",
+      "forecast_start_local": "2025-08-01T00:00:00+02:00",
+      "forecast_start_utc": "2025-07-31T22:00:00+00:00",
+      "purpose": "Validation",
+      "split_id": "2025-08_06m",
+      "training_calendar_hours_per_station": 4393,
+      "training_history_months": 6,
+      "training_months": [
+        "2024-09",
+        "2024-10",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07"
+      ],
+      "training_rows_before_feature_checks": 1111429
+    },
+    {
+      "cohort_id": "2025-09",
+      "eligible_stations": 251,
+      "evaluation_calendar_hours_per_station": 1465,
+      "evaluation_months": [
+        "2025-09",
+        "2025-10"
+      ],
+      "evaluation_rows_before_feature_checks": 367715,
+      "forecast_end_local_exclusive": "2025-11-01T00:00:00+01:00",
+      "forecast_end_utc_exclusive": "2025-10-31T23:00:00+00:00",
+      "forecast_start_local": "2025-09-01T00:00:00+02:00",
+      "forecast_start_utc": "2025-08-31T22:00:00+00:00",
+      "purpose": "Final test",
+      "split_id": "2025-09_01m",
+      "training_calendar_hours_per_station": 744,
+      "training_history_months": 1,
+      "training_months": [
+        "2025-08"
+      ],
+      "training_rows_before_feature_checks": 186744
+    },
+    {
+      "cohort_id": "2025-09",
+      "eligible_stations": 251,
+      "evaluation_calendar_hours_per_station": 1465,
+      "evaluation_months": [
+        "2025-09",
+        "2025-10"
+      ],
+      "evaluation_rows_before_feature_checks": 367715,
+      "forecast_end_local_exclusive": "2025-11-01T00:00:00+01:00",
+      "forecast_end_utc_exclusive": "2025-10-31T23:00:00+00:00",
+      "forecast_start_local": "2025-09-01T00:00:00+02:00",
+      "forecast_start_utc": "2025-08-31T22:00:00+00:00",
+      "purpose": "Final test",
+      "split_id": "2025-09_03m",
+      "training_calendar_hours_per_station": 2208,
+      "training_history_months": 3,
+      "training_months": [
+        "2025-06",
+        "2025-07",
+        "2025-08"
+      ],
+      "training_rows_before_feature_checks": 554208
+    },
+    {
+      "cohort_id": "2025-09",
+      "eligible_stations": 251,
+      "evaluation_calendar_hours_per_station": 1465,
+      "evaluation_months": [
+        "2025-09",
+        "2025-10"
+      ],
+      "evaluation_rows_before_feature_checks": 367715,
+      "forecast_end_local_exclusive": "2025-11-01T00:00:00+01:00",
+      "forecast_end_utc_exclusive": "2025-10-31T23:00:00+00:00",
+      "forecast_start_local": "2025-09-01T00:00:00+02:00",
+      "forecast_start_utc": "2025-08-31T22:00:00+00:00",
+      "purpose": "Final test",
+      "split_id": "2025-09_06m",
+      "training_calendar_hours_per_station": 4417,
+      "training_history_months": 6,
+      "training_months": [
+        "2024-10",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08"
+      ],
+      "training_rows_before_feature_checks": 1108667
+    },
+    {
+      "cohort_id": "2025-09",
+      "eligible_stations": 251,
+      "evaluation_calendar_hours_per_station": 1465,
+      "evaluation_months": [
+        "2025-09",
+        "2025-10"
+      ],
+      "evaluation_rows_before_feature_checks": 367715,
+      "forecast_end_local_exclusive": "2025-11-01T00:00:00+01:00",
+      "forecast_end_utc_exclusive": "2025-10-31T23:00:00+00:00",
+      "forecast_start_local": "2025-09-01T00:00:00+02:00",
+      "forecast_start_utc": "2025-08-31T22:00:00+00:00",
+      "purpose": "Final test",
+      "split_id": "2025-09_12m",
+      "training_calendar_hours_per_station": 8809,
+      "training_history_months": 12,
+      "training_months": [
+        "2024-04",
+        "2024-05",
+        "2024-06",
+        "2024-07",
+        "2024-08",
+        "2024-09",
+        "2024-10",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08"
+      ],
+      "training_rows_before_feature_checks": 2211059
+    }
+  ],
+  "station_rule": "At least one departure in every earlier selected month and in the 7 local days immediately before the origin",
+  "target_column": "departures",
+  "target_definition": "Departures during [hour_utc, hour_utc + 1 hour), predicted at hour_utc",
+  "test_rule": "September-October 2025 is reserved for final scoring after the design and model settings are fixed",
+  "time_key": "hour_utc",
+  "training_history_unit": "Selected April-October calendar months; not consecutive elapsed months",
+  "tuning_rule": "Use only June-August validation; keep chosen settings consistent within each model across final training histories",
+  "twelve_month_rule": "No earlier 12-month validation is possible; transfer settings selected using the shorter histories",
+  "version": "step13_v1",
+  "weather_rule": "Retain Step 12's one-hour observation delay; historical publication latency is an assumption"
+}

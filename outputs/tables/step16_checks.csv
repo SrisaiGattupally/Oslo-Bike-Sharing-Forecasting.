@@ -1,0 +1,4 @@
+validation_month,stations,prediction_rows,expected_rows,previous_week_matches,earlier_source_rows,final_test_rows_scored,status
+2025-06,254,182880,182880,182880,182880,0,PASS
+2025-07,253,188232,188232,188232,188232,0,PASS
+2025-08,253,188232,188232,188232,188232,0,PASS

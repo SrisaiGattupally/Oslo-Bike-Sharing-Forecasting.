@@ -1,0 +1,3 @@
+period,stations,hours_per_station,station_hour_rows,recorded_departures
+Pre-test,251,8809,2211059,1623831
+Final test,251,1465,367715,233414

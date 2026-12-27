@@ -1,0 +1,10 @@
+element,quality,readings,accepted
+air_temperature,0,10272,10272
+air_temperature,1,1,1
+air_temperature,6,1,0
+sum(precipitation_amount PT1H),0,10273,10273
+sum(precipitation_amount PT1H),1,1,1
+wind_speed,0,10262,10262
+wind_speed,1,1,1
+wind_speed,4,8,8
+wind_speed,6,3,0

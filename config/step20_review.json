@@ -1,0 +1,25 @@
+{
+  "step": 20,
+  "model_selection_status": "Completed; existing Step 19 settings retained",
+  "selected_candidates": {
+    "poisson": "P01",
+    "random_forest": "R06",
+    "hist_gradient_boosting": "G02"
+  },
+  "settings_file": "config/step19_best_settings.json",
+  "source_sha256": {
+    "step19_run_results.csv": "bee8d5570f935152d669eb0eccc5e51b7a60f480daec7d63fbee40f1ea8869b3",
+    "step19_candidate_summary.csv": "f32ec101fa1a711c5c38fe5e239a82e411df06a1ce288413501eb23adf017368",
+    "step19_best_settings.json": "28b433585cae9cc3953185b11c0e4cb3f9cd38017edc45c16c799c6df14fd46f"
+  },
+  "timing_exception": {
+    "run_id": "R06_2025-08_06m",
+    "recorded_fit_seconds": 67524.9101531,
+    "use_for_computing_cost_comparison": false,
+    "reason": "Laptop hibernation during Cell 20; elapsed timing is unsuitable.",
+    "affected_aggregate": "R06 total_fit_seconds in the Step 19 summary",
+    "action": "Preserve original records. Obtain final resource measurements in uninterrupted runs."
+  },
+  "scope_revision_status": "Awaiting Satheendra confirmation",
+  "final_test_scored_in_this_step": false
+}

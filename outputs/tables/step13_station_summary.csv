@@ -1,0 +1,5 @@
+cohort_id,purpose,earlier_selected_months,recent_activity_from_local,origin_local,stations_observed_earlier,eligible_stations
+2025-06,Validation,9,2025-05-25T00:00:00,2025-06-01T00:00:00,274,254
+2025-07,Validation,10,2025-06-24T00:00:00,2025-07-01T00:00:00,274,253
+2025-08,Validation,11,2025-07-25T00:00:00,2025-08-01T00:00:00,274,253
+2025-09,Final test,12,2025-08-25T00:00:00,2025-09-01T00:00:00,274,251

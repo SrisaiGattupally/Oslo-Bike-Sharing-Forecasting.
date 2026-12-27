@@ -1,0 +1,4 @@
+model,split_id,feature_group,training_rows,validation_rows,encoded_columns,iterations_or_trees,fit_seconds,predict_seconds,final_test_rows_scored,warnings,status
+poisson,2025-06_01m,F3,188976,182880,297,12,0.786222800030373,0.26619280001614243,0,,PASS
+random_forest,2025-06_01m,F3,188976,182880,297,100,29.044788099941798,2.8871235999977216,0,,PASS
+hist_gradient_boosting,2025-06_01m,F3,188976,182880,15,100,4.826911500073038,1.8064271000912413,0,,PASS

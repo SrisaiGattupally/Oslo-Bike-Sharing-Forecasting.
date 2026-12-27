@@ -1,0 +1,53 @@
+{
+  "checks": {
+    "encoded_columns": 297,
+    "feature_group": "F3",
+    "final_test_rows_scored": 0,
+    "fit_seconds": 0.786222800030373,
+    "iterations_or_trees": 12,
+    "model": "poisson",
+    "predict_seconds": 0.26619280001614243,
+    "split_id": "2025-06_01m",
+    "status": "PASS",
+    "training_rows": 188976,
+    "validation_rows": 182880,
+    "warnings": ""
+  },
+  "files": {
+    "models/step17/poisson.joblib": "b49ef00732107e43ac25ba1b6541686adf8745650ff98c1f2e8ec8ca47cbe777",
+    "outputs/predictions/step17_poisson_2025-06_01m_F3.parquet": "2a6da5fc9de3ec8a9e52fb515ab09cae63513d85b3a238b4b01ca3c646447a6d"
+  },
+  "policy": {
+    "feature_group": "F3",
+    "parameters": {
+      "alpha": 1.0,
+      "fit_intercept": true,
+      "max_iter": 1000,
+      "solver": "lbfgs",
+      "tol": 1e-05,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "purpose": "Initial model check; settings are provisional, not the final tuning selection",
+    "software": {
+      "joblib": "1.6.0",
+      "numpy": "2.5.4",
+      "pandas": "3.0.6",
+      "scipy": "1.18.1",
+      "sklearn": "1.9.1"
+    },
+    "split_id": "2025-06_01m",
+    "step16_sha256": "b641635b264a26daed1f9f411116773cf5cd95e8075a7b4d463fcf1f163c27fb",
+    "templates_sha256": "e604dfba3ec0f77cda8c2aafbbaf875aaff086d1d975eba36e047e4b4b920eac",
+    "threads": 1,
+    "version": "step17_v1"
+  },
+  "scores": {
+    "MAE": 0.8314839673227378,
+    "MASE": 1.181733435919031,
+    "MASE_excluded_stations": 0,
+    "MASE_stations": 254,
+    "RMSE": 1.3049689447913908,
+    "model": "poisson"
+  }
+}

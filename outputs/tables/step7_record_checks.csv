@@ -1,0 +1,9 @@
+Check,Pre-test,Final test
+rows,1705897,244334
+Missing/invalid/nonpositive duration,0,0
+Duration below 60 seconds (review),0,0
+Duration above 24 hours (review),0,0
+Duration differs from timestamps by >2 seconds (review),0,0
+Missing/invalid start coordinates,0,0
+Missing/invalid end coordinates,0,0
+Extra copies of identical trip records,7,0

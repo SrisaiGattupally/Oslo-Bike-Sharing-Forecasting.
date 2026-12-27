@@ -1,0 +1,19 @@
+{
+  "config": "12m_R06_F1",
+  "candidate": "R06",
+  "months": 12,
+  "feature_set": "F1",
+  "train_rows": 2125970,
+  "expected_mae": 0.5894292945092608,
+  "model_signature": "1007c564f296cd814ca0d891574e447d3b240af57fd4ea9bbc58eec24697289f",
+  "fit_s": 3562.496305699984,
+  "predict_s": 8.363830199989025,
+  "fit_peak_mib": 833.7578125,
+  "predict_peak_mib": 249.390625,
+  "peak_mib": 833.7578125,
+  "benchmark_mae": 0.5894292945092608,
+  "test_rows": 366962,
+  "repeat": 1,
+  "protocol": "41930c699b85433bba88f67ce8d24fea56cde2edd89835a2d45e7f499bbadb1a",
+  "completed_utc": "2026-12-18T19:59:14.767821+00:00"
+}

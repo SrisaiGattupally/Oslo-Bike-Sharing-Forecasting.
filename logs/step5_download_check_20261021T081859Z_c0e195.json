@@ -1,0 +1,110 @@
+{
+  "verified_at_utc": "2026-10-21T08:18:59.747092+00:00",
+  "status": "PASS",
+  "file_count": 14,
+  "total_bytes": 403658892,
+  "manifest_file": "config/trip_download_manifest.json",
+  "manifest_sha256": "a3d80e5c8e9597bf2f9b39c6e71657e79941888f47b7cc3ef9ce47f9adae158b",
+  "files": [
+    {
+      "month": "2024-04",
+      "relative_path": "data_raw/trips/oslo_trips_2024_04.csv",
+      "bytes": 17727416,
+      "sha256": "b0b8d9b99f98c55d4def098658fddaef845314f2da738affd939e0c0a933df06",
+      "study_role": "pretest_available"
+    },
+    {
+      "month": "2024-05",
+      "relative_path": "data_raw/trips/oslo_trips_2024_05.csv",
+      "bytes": 35081967,
+      "sha256": "c85ba9f339c57f98ebf199e73e8ff70bc27cd813cbd32fa662213f6a7ed92cd4",
+      "study_role": "pretest_available"
+    },
+    {
+      "month": "2024-06",
+      "relative_path": "data_raw/trips/oslo_trips_2024_06.csv",
+      "bytes": 34658063,
+      "sha256": "0d9ac2f22fc146de31a1d7a780421fb16c2ed732def98a3f83998f7a4fdc4ff8",
+      "study_role": "pretest_available"
+    },
+    {
+      "month": "2024-07",
+      "relative_path": "data_raw/trips/oslo_trips_2024_07.csv",
+      "bytes": 25727525,
+      "sha256": "2bb46ee3b040fd3e6472f9fb02784682e77eea6d2999f7f893ff34ade690a269",
+      "study_role": "pretest_available"
+    },
+    {
+      "month": "2024-08",
+      "relative_path": "data_raw/trips/oslo_trips_2024_08.csv",
+      "bytes": 36704380,
+      "sha256": "38884085a0ed526ce7c1a01121716c9294a5ce10339b9bdc515453e4244b8ef4",
+      "study_role": "pretest_available"
+    },
+    {
+      "month": "2024-09",
+      "relative_path": "data_raw/trips/oslo_trips_2024_09.csv",
+      "bytes": 30534738,
+      "sha256": "9fb0d292fbeae72a3359a6374831143d9d7f7f7b85ebd15692e3317e3ac6402c",
+      "study_role": "pretest_available"
+    },
+    {
+      "month": "2024-10",
+      "relative_path": "data_raw/trips/oslo_trips_2024_10.csv",
+      "bytes": 24590411,
+      "sha256": "440f24f90ffa1dafab3cfbb5fcabf68efe5e8d41803fcc6b11ca626482e21c9c",
+      "study_role": "pretest_available"
+    },
+    {
+      "month": "2025-04",
+      "relative_path": "data_raw/trips/oslo_trips_2025_04.csv",
+      "bytes": 20323144,
+      "sha256": "88910e86c339372ecaef4cccb0fd3ff5cee977a13763a131a3755e958bae0bc0",
+      "study_role": "pretest_available"
+    },
+    {
+      "month": "2025-05",
+      "relative_path": "data_raw/trips/oslo_trips_2025_05.csv",
+      "bytes": 29729612,
+      "sha256": "6d1e5198cf71b95e5e44f61ff2cc8f040cbf628630911216b8b973c031502c96",
+      "study_role": "pretest_available"
+    },
+    {
+      "month": "2025-06",
+      "relative_path": "data_raw/trips/oslo_trips_2025_06.csv",
+      "bytes": 30864682,
+      "sha256": "8dcfd84ebfae929b02aeefcf355bd38d5eb194171f98a04a7ee223048bac4157",
+      "study_role": "pretest_available"
+    },
+    {
+      "month": "2025-07",
+      "relative_path": "data_raw/trips/oslo_trips_2025_07.csv",
+      "bytes": 30344260,
+      "sha256": "83dcf2efd70ea2d5f1258453572f2c493dc06bb2a241f6b553a5f842570757e2",
+      "study_role": "pretest_available"
+    },
+    {
+      "month": "2025-08",
+      "relative_path": "data_raw/trips/oslo_trips_2025_08.csv",
+      "bytes": 36699783,
+      "sha256": "93e9eb603f77f600364dc7235b10de234050a88e82339368e226afb3cda0f0f5",
+      "study_role": "pretest_available"
+    },
+    {
+      "month": "2025-09",
+      "relative_path": "data_raw/trips/oslo_trips_2025_09.csv",
+      "bytes": 28699185,
+      "sha256": "fa5320fa7553ebf819cf5a5435fd4325c800ff5e404fac12fca4cafd96e3e798",
+      "study_role": "final_test_reserved"
+    },
+    {
+      "month": "2025-10",
+      "relative_path": "data_raw/trips/oslo_trips_2025_10.csv",
+      "bytes": 21973726,
+      "sha256": "e94e09bd8774f0d450a068d06c2eb5718739650f9372c8de8ef5e319db12f96f",
+      "study_role": "final_test_reserved"
+    }
+  ],
+  "verification_scope": "Download sizes, saved SHA-256 fingerprints, CSV headers and first-row structure only.",
+  "final_test_note": "September\u2013October 2025 downloaded and reserved; no model selection or demand analysis performed."
+}

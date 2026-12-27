@@ -1,0 +1,76 @@
+{
+  "models": {
+    "hist_gradient_boosting": {
+      "candidate_id": "G02",
+      "mean_validation_MAE": 0.6835168890478538,
+      "parameters": {
+        "categorical_features": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "early_stopping": false,
+        "interaction_cst": null,
+        "l2_regularization": 1.0,
+        "learning_rate": 0.1,
+        "loss": "poisson",
+        "max_bins": 255,
+        "max_depth": null,
+        "max_features": 1.0,
+        "max_iter": 100,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 20,
+        "monotonic_cst": null,
+        "n_iter_no_change": 10,
+        "quantile": null,
+        "random_state": 42,
+        "scoring": "loss",
+        "tol": 1e-07,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    "poisson": {
+      "candidate_id": "P01",
+      "mean_validation_MAE": 0.7327455697685155,
+      "parameters": {
+        "alpha": 0.0001,
+        "fit_intercept": true,
+        "max_iter": 1000,
+        "solver": "lbfgs",
+        "tol": 1e-05,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    "random_forest": {
+      "candidate_id": "R06",
+      "mean_validation_MAE": 0.7428273908266851,
+      "parameters": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "criterion": "poisson",
+        "max_depth": 16,
+        "max_features": 0.25,
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 10,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 100,
+        "n_jobs": 1,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+      }
+    }
+  },
+  "plan_sha256": "15991dc2a51895fc78c9ade974cfe2896f4d526d89ba4e3bdcb069aa1c66f208",
+  "results_sha256": "bee8d5570f935152d669eb0eccc5e51b7a60f480daec7d63fbee40f1ea8869b3",
+  "selection_rule": "One candidate per model: lowest equally weighted mean MAE over all nine splits; exact ties by candidate ID"
+}

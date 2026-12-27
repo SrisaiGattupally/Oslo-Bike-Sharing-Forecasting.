@@ -1,0 +1,3 @@
+period,stations,station_hour_rows,recorded_departures,missing_weather_rows,rows_with_filled_weather
+Pre-test,251,2211059,1623831,0,502
+Final test,251,367715,233414,0,251

@@ -1,0 +1,12 @@
+{
+  "version": "rq1-v1",
+  "database_size": 497037312,
+  "database_modified_ns": 1793032491405495600,
+  "test_sha256": "4e4a17799f5cddf294f05414bf7245c0205de9f563d88ade531ce7de5937a7db",
+  "scale_sha256": "8fd511c936e2d1d52ba87ae02e67055f22c8bc8e3774120917a59b57041c4aa0",
+  "python": "3.14.0",
+  "pandas": "3.0.6",
+  "duckdb": "1.5.6",
+  "scikit_learn": "1.9.1",
+  "threads": 1
+}

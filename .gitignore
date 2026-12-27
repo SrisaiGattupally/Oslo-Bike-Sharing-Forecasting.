@@ -1,0 +1,11 @@
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Identified confidential files
+/config/environment_20261021T074910Z_a00ce8.json
+/outputs/step26_benchmark/benchmark_environment.json
+/outputs/oslo_thesis_final_results_pack.zip
+/outputs/step28_final_results/oslo_final_accuracy_review.zip

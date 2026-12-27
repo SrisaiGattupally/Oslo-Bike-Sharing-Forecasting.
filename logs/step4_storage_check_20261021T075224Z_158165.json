@@ -1,0 +1,28 @@
+{
+  "verified_at_utc": "2026-10-21T07:52:24.092062+00:00",
+  "setup_run_id": "20261021T074910Z_a00ce8",
+  "status": "PASS",
+  "fixture_only": true,
+  "rows_checked": 3,
+  "python_version": "3.14.0",
+  "core_package_versions": {
+    "duckdb": "1.5.6",
+    "pandas": "3.0.6",
+    "pyarrow": "26.0.0",
+    "numpy": "2.5.4",
+    "psutil": "7.2.2"
+  },
+  "environment_file": "config/environment_20261021T074910Z_a00ce8.json",
+  "requirements_file": "config/requirements_20261021T074910Z_a00ce8.txt",
+  "database_file": "database/oslo_bike_thesis.duckdb",
+  "parquet_file": "data_processed/setup_checks/storage_roundtrip.parquet",
+  "parquet_sha256": "ea78fefce91f95e4e945c275f4df6b6b030ff316f6020094c3efe14f0341b3f6",
+  "checks": [
+    "Earlier write-session marker absent after requested kernel restart",
+    "Software record and installed core versions match",
+    "DuckDB reopened read-only; every sample value matches",
+    "Parquet reopened; every sample value matches",
+    "UTC timestamps and integer counts retained",
+    "Oslo repeated 02:00 hours remain distinct"
+  ]
+}

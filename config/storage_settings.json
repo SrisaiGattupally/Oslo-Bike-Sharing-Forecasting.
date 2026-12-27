@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "database_file": "database/oslo_bike_thesis.duckdb",
+  "setup_parquet_file": "data_processed/setup_checks/storage_roundtrip.parquet",
+  "temporary_directory": "database/duckdb_temp",
+  "duckdb_memory_limit": "512MB",
+  "duckdb_threads": 1,
+  "database_time_zone": "UTC",
+  "display_time_zone": "Europe/Oslo"
+}

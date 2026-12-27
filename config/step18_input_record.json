@@ -1,0 +1,18 @@
+{
+  "file_sha256": "99957a496da44b2c8fa91448d1a7cd44307aa7a2b61b509ccbd912c56f202058",
+  "specification": {
+    "input_signature": "51adf9b97ea1212a77ec1bdfa27bad88",
+    "software": {
+      "joblib": "1.6.0",
+      "numpy": "2.5.4",
+      "pandas": "3.0.6",
+      "scipy": "1.18.1",
+      "sklearn": "1.9.1"
+    },
+    "step17_records": {
+      "hist_gradient_boosting": "0feecb3a4c021b6a5295dd4a07a3e5c98577d17d77b933a1c8c853cd6c7671ed",
+      "poisson": "d768c3f199b3e524de7c20bd15e2e5831b8f4a14a5fd70449eaf744f5362d10e",
+      "random_forest": "407404ef285cb502b49a8f897a088402bf20d836e4c8b4bdd68817fc00443f52"
+    }
+  }
+}

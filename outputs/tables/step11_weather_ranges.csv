@@ -1,0 +1,4 @@
+variable,min,max
+temperature_c,-3.5,32.6
+precipitation_mm,0.0,32.5
+wind_speed_ms,0.0,9.9

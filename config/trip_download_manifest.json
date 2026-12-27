@@ -1,0 +1,279 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-10-21T08:16:39.706698+00:00",
+  "source_page": "https://oslobysykkel.no/en/open-data/historical",
+  "provider": "Oslo City Bike / Urban Sharing",
+  "licence": "Norwegian Licence for Open Government Data (NLOD) 2.0",
+  "licence_url": "https://data.norge.no/nlod/no/2.0",
+  "selection": [
+    {
+      "month": "2024-04",
+      "url": "https://data.urbansharing.com/oslobysykkel.no/trips/v1/2024/04.csv",
+      "relative_path": "data_raw/trips/oslo_trips_2024_04.csv",
+      "study_role": "pretest_available"
+    },
+    {
+      "month": "2024-05",
+      "url": "https://data.urbansharing.com/oslobysykkel.no/trips/v1/2024/05.csv",
+      "relative_path": "data_raw/trips/oslo_trips_2024_05.csv",
+      "study_role": "pretest_available"
+    },
+    {
+      "month": "2024-06",
+      "url": "https://data.urbansharing.com/oslobysykkel.no/trips/v1/2024/06.csv",
+      "relative_path": "data_raw/trips/oslo_trips_2024_06.csv",
+      "study_role": "pretest_available"
+    },
+    {
+      "month": "2024-07",
+      "url": "https://data.urbansharing.com/oslobysykkel.no/trips/v1/2024/07.csv",
+      "relative_path": "data_raw/trips/oslo_trips_2024_07.csv",
+      "study_role": "pretest_available"
+    },
+    {
+      "month": "2024-08",
+      "url": "https://data.urbansharing.com/oslobysykkel.no/trips/v1/2024/08.csv",
+      "relative_path": "data_raw/trips/oslo_trips_2024_08.csv",
+      "study_role": "pretest_available"
+    },
+    {
+      "month": "2024-09",
+      "url": "https://data.urbansharing.com/oslobysykkel.no/trips/v1/2024/09.csv",
+      "relative_path": "data_raw/trips/oslo_trips_2024_09.csv",
+      "study_role": "pretest_available"
+    },
+    {
+      "month": "2024-10",
+      "url": "https://data.urbansharing.com/oslobysykkel.no/trips/v1/2024/10.csv",
+      "relative_path": "data_raw/trips/oslo_trips_2024_10.csv",
+      "study_role": "pretest_available"
+    },
+    {
+      "month": "2025-04",
+      "url": "https://data.urbansharing.com/oslobysykkel.no/trips/v1/2025/04.csv",
+      "relative_path": "data_raw/trips/oslo_trips_2025_04.csv",
+      "study_role": "pretest_available"
+    },
+    {
+      "month": "2025-05",
+      "url": "https://data.urbansharing.com/oslobysykkel.no/trips/v1/2025/05.csv",
+      "relative_path": "data_raw/trips/oslo_trips_2025_05.csv",
+      "study_role": "pretest_available"
+    },
+    {
+      "month": "2025-06",
+      "url": "https://data.urbansharing.com/oslobysykkel.no/trips/v1/2025/06.csv",
+      "relative_path": "data_raw/trips/oslo_trips_2025_06.csv",
+      "study_role": "pretest_available"
+    },
+    {
+      "month": "2025-07",
+      "url": "https://data.urbansharing.com/oslobysykkel.no/trips/v1/2025/07.csv",
+      "relative_path": "data_raw/trips/oslo_trips_2025_07.csv",
+      "study_role": "pretest_available"
+    },
+    {
+      "month": "2025-08",
+      "url": "https://data.urbansharing.com/oslobysykkel.no/trips/v1/2025/08.csv",
+      "relative_path": "data_raw/trips/oslo_trips_2025_08.csv",
+      "study_role": "pretest_available"
+    },
+    {
+      "month": "2025-09",
+      "url": "https://data.urbansharing.com/oslobysykkel.no/trips/v1/2025/09.csv",
+      "relative_path": "data_raw/trips/oslo_trips_2025_09.csv",
+      "study_role": "final_test_reserved"
+    },
+    {
+      "month": "2025-10",
+      "url": "https://data.urbansharing.com/oslobysykkel.no/trips/v1/2025/10.csv",
+      "relative_path": "data_raw/trips/oslo_trips_2025_10.csv",
+      "study_role": "final_test_reserved"
+    }
+  ],
+  "files": {
+    "2024-04": {
+      "source_url": "https://data.urbansharing.com/oslobysykkel.no/trips/v1/2024/04.csv",
+      "response_url": "https://data.urbansharing.com/oslobysykkel.no/trips/v1/2024/04.csv",
+      "relative_path": "data_raw/trips/oslo_trips_2024_04.csv",
+      "downloaded_at_utc": "2026-10-21T08:17:33.822463+00:00",
+      "bytes": 17727416,
+      "server_content_length": 17727416,
+      "sha256": "b0b8d9b99f98c55d4def098658fddaef845314f2da738affd939e0c0a933df06",
+      "server_etag": "\"1f63c2eb9c5d59ffb7cbffe2a498cf9a\"",
+      "server_last_modified": "Fri, 31 May 2024 18:16:13 GMT",
+      "content_type": "text/csv",
+      "study_role": "pretest_available"
+    },
+    "2024-05": {
+      "source_url": "https://data.urbansharing.com/oslobysykkel.no/trips/v1/2024/05.csv",
+      "response_url": "https://data.urbansharing.com/oslobysykkel.no/trips/v1/2024/05.csv",
+      "relative_path": "data_raw/trips/oslo_trips_2024_05.csv",
+      "downloaded_at_utc": "2026-10-21T08:17:36.002098+00:00",
+      "bytes": 35081967,
+      "server_content_length": 35081967,
+      "sha256": "c85ba9f339c57f98ebf199e73e8ff70bc27cd813cbd32fa662213f6a7ed92cd4",
+      "server_etag": "\"51140457458cb2b6ce4af081f01cdf92\"",
+      "server_last_modified": "Sun, 30 Jun 2024 18:16:18 GMT",
+      "content_type": "text/csv",
+      "study_role": "pretest_available"
+    },
+    "2024-06": {
+      "source_url": "https://data.urbansharing.com/oslobysykkel.no/trips/v1/2024/06.csv",
+      "response_url": "https://data.urbansharing.com/oslobysykkel.no/trips/v1/2024/06.csv",
+      "relative_path": "data_raw/trips/oslo_trips_2024_06.csv",
+      "downloaded_at_utc": "2026-10-21T08:17:37.499923+00:00",
+      "bytes": 34658063,
+      "server_content_length": 34658063,
+      "sha256": "0d9ac2f22fc146de31a1d7a780421fb16c2ed732def98a3f83998f7a4fdc4ff8",
+      "server_etag": "\"5064fe7271d9140560b1600f728bd4cb\"",
+      "server_last_modified": "Wed, 31 Jul 2024 18:16:07 GMT",
+      "content_type": "text/csv",
+      "study_role": "pretest_available"
+    },
+    "2024-07": {
+      "source_url": "https://data.urbansharing.com/oslobysykkel.no/trips/v1/2024/07.csv",
+      "response_url": "https://data.urbansharing.com/oslobysykkel.no/trips/v1/2024/07.csv",
+      "relative_path": "data_raw/trips/oslo_trips_2024_07.csv",
+      "downloaded_at_utc": "2026-10-21T08:17:38.826048+00:00",
+      "bytes": 25727525,
+      "server_content_length": 25727525,
+      "sha256": "2bb46ee3b040fd3e6472f9fb02784682e77eea6d2999f7f893ff34ade690a269",
+      "server_etag": "\"5405ad929e70a5336aee096b40d73aa8\"",
+      "server_last_modified": "Sat, 31 Aug 2024 18:16:00 GMT",
+      "content_type": "text/csv",
+      "study_role": "pretest_available"
+    },
+    "2024-08": {
+      "source_url": "https://data.urbansharing.com/oslobysykkel.no/trips/v1/2024/08.csv",
+      "response_url": "https://data.urbansharing.com/oslobysykkel.no/trips/v1/2024/08.csv",
+      "relative_path": "data_raw/trips/oslo_trips_2024_08.csv",
+      "downloaded_at_utc": "2026-10-21T08:17:40.713117+00:00",
+      "bytes": 36704380,
+      "server_content_length": 36704380,
+      "sha256": "38884085a0ed526ce7c1a01121716c9294a5ce10339b9bdc515453e4244b8ef4",
+      "server_etag": "\"5a377c8e690cadd0a462599276f93a00\"",
+      "server_last_modified": "Mon, 30 Sep 2024 18:16:13 GMT",
+      "content_type": "text/csv",
+      "study_role": "pretest_available"
+    },
+    "2024-09": {
+      "source_url": "https://data.urbansharing.com/oslobysykkel.no/trips/v1/2024/09.csv",
+      "response_url": "https://data.urbansharing.com/oslobysykkel.no/trips/v1/2024/09.csv",
+      "relative_path": "data_raw/trips/oslo_trips_2024_09.csv",
+      "downloaded_at_utc": "2026-10-21T08:17:42.234240+00:00",
+      "bytes": 30534738,
+      "server_content_length": 30534738,
+      "sha256": "9fb0d292fbeae72a3359a6374831143d9d7f7f7b85ebd15692e3317e3ac6402c",
+      "server_etag": "\"bc04e5500e345fcd1fbe10db8c80e060\"",
+      "server_last_modified": "Thu, 31 Oct 2024 18:16:32 GMT",
+      "content_type": "text/csv",
+      "study_role": "pretest_available"
+    },
+    "2024-10": {
+      "source_url": "https://data.urbansharing.com/oslobysykkel.no/trips/v1/2024/10.csv",
+      "response_url": "https://data.urbansharing.com/oslobysykkel.no/trips/v1/2024/10.csv",
+      "relative_path": "data_raw/trips/oslo_trips_2024_10.csv",
+      "downloaded_at_utc": "2026-10-21T08:17:44.005121+00:00",
+      "bytes": 24590411,
+      "server_content_length": 24590411,
+      "sha256": "440f24f90ffa1dafab3cfbb5fcabf68efe5e8d41803fcc6b11ca626482e21c9c",
+      "server_etag": "\"b9f010b880039a878fb7f2e0b08b882d\"",
+      "server_last_modified": "Sat, 30 Nov 2024 18:15:53 GMT",
+      "content_type": "text/csv",
+      "study_role": "pretest_available"
+    },
+    "2025-04": {
+      "source_url": "https://data.urbansharing.com/oslobysykkel.no/trips/v1/2025/04.csv",
+      "response_url": "https://data.urbansharing.com/oslobysykkel.no/trips/v1/2025/04.csv",
+      "relative_path": "data_raw/trips/oslo_trips_2025_04.csv",
+      "downloaded_at_utc": "2026-10-21T08:17:45.097937+00:00",
+      "bytes": 20323144,
+      "server_content_length": 20323144,
+      "sha256": "88910e86c339372ecaef4cccb0fd3ff5cee977a13763a131a3755e958bae0bc0",
+      "server_etag": "\"2e1680c94796458aa6d902019a06024c\"",
+      "server_last_modified": "Sat, 31 May 2025 18:15:54 GMT",
+      "content_type": "text/csv",
+      "study_role": "pretest_available"
+    },
+    "2025-05": {
+      "source_url": "https://data.urbansharing.com/oslobysykkel.no/trips/v1/2025/05.csv",
+      "response_url": "https://data.urbansharing.com/oslobysykkel.no/trips/v1/2025/05.csv",
+      "relative_path": "data_raw/trips/oslo_trips_2025_05.csv",
+      "downloaded_at_utc": "2026-10-21T08:17:46.362090+00:00",
+      "bytes": 29729612,
+      "server_content_length": 29729612,
+      "sha256": "6d1e5198cf71b95e5e44f61ff2cc8f040cbf628630911216b8b973c031502c96",
+      "server_etag": "\"ff60f58858b01c8777833ceb3559769e\"",
+      "server_last_modified": "Mon, 30 Jun 2025 18:16:04 GMT",
+      "content_type": "text/csv",
+      "study_role": "pretest_available"
+    },
+    "2025-06": {
+      "source_url": "https://data.urbansharing.com/oslobysykkel.no/trips/v1/2025/06.csv",
+      "response_url": "https://data.urbansharing.com/oslobysykkel.no/trips/v1/2025/06.csv",
+      "relative_path": "data_raw/trips/oslo_trips_2025_06.csv",
+      "downloaded_at_utc": "2026-10-21T08:17:48.363100+00:00",
+      "bytes": 30864682,
+      "server_content_length": 30864682,
+      "sha256": "8dcfd84ebfae929b02aeefcf355bd38d5eb194171f98a04a7ee223048bac4157",
+      "server_etag": "\"fae57876b3a6c96d7d93d9eceecf542c\"",
+      "server_last_modified": "Thu, 31 Jul 2025 18:16:07 GMT",
+      "content_type": "text/csv",
+      "study_role": "pretest_available"
+    },
+    "2025-07": {
+      "source_url": "https://data.urbansharing.com/oslobysykkel.no/trips/v1/2025/07.csv",
+      "response_url": "https://data.urbansharing.com/oslobysykkel.no/trips/v1/2025/07.csv",
+      "relative_path": "data_raw/trips/oslo_trips_2025_07.csv",
+      "downloaded_at_utc": "2026-10-21T08:17:50.029102+00:00",
+      "bytes": 30344260,
+      "server_content_length": 30344260,
+      "sha256": "83dcf2efd70ea2d5f1258453572f2c493dc06bb2a241f6b553a5f842570757e2",
+      "server_etag": "\"19720c8377967fc43bc56cb56d4d8116\"",
+      "server_last_modified": "Sun, 31 Aug 2025 18:16:11 GMT",
+      "content_type": "text/csv",
+      "study_role": "pretest_available"
+    },
+    "2025-08": {
+      "source_url": "https://data.urbansharing.com/oslobysykkel.no/trips/v1/2025/08.csv",
+      "response_url": "https://data.urbansharing.com/oslobysykkel.no/trips/v1/2025/08.csv",
+      "relative_path": "data_raw/trips/oslo_trips_2025_08.csv",
+      "downloaded_at_utc": "2026-10-21T08:17:51.669675+00:00",
+      "bytes": 36699783,
+      "server_content_length": 36699783,
+      "sha256": "93e9eb603f77f600364dc7235b10de234050a88e82339368e226afb3cda0f0f5",
+      "server_etag": "\"2f04148f6a4d6596cf8f90db1d86d1f7\"",
+      "server_last_modified": "Tue, 30 Sep 2025 18:16:44 GMT",
+      "content_type": "text/csv",
+      "study_role": "pretest_available"
+    },
+    "2025-09": {
+      "source_url": "https://data.urbansharing.com/oslobysykkel.no/trips/v1/2025/09.csv",
+      "response_url": "https://data.urbansharing.com/oslobysykkel.no/trips/v1/2025/09.csv",
+      "relative_path": "data_raw/trips/oslo_trips_2025_09.csv",
+      "downloaded_at_utc": "2026-10-21T08:17:52.831298+00:00",
+      "bytes": 28699185,
+      "server_content_length": 28699185,
+      "sha256": "fa5320fa7553ebf819cf5a5435fd4325c800ff5e404fac12fca4cafd96e3e798",
+      "server_etag": "\"7e51cbcea847f4fcc650ecda46f35c4f\"",
+      "server_last_modified": "Fri, 31 Oct 2025 18:16:11 GMT",
+      "content_type": "text/csv",
+      "study_role": "final_test_reserved"
+    },
+    "2025-10": {
+      "source_url": "https://data.urbansharing.com/oslobysykkel.no/trips/v1/2025/10.csv",
+      "response_url": "https://data.urbansharing.com/oslobysykkel.no/trips/v1/2025/10.csv",
+      "relative_path": "data_raw/trips/oslo_trips_2025_10.csv",
+      "downloaded_at_utc": "2026-10-21T08:17:55.242311+00:00",
+      "bytes": 21973726,
+      "server_content_length": 21973726,
+      "sha256": "e94e09bd8774f0d450a068d06c2eb5718739650f9372c8de8ef5e319db12f96f",
+      "server_etag": "\"0fdec1c74166c4a7c23eca609a634ac1\"",
+      "server_last_modified": "Sun, 30 Nov 2025 18:15:46 GMT",
+      "content_type": "text/csv",
+      "study_role": "final_test_reserved"
+    }
+  },
+  "scope_note": "Original published CSV files; no cleaning or modelling performed in Step 5."
+}

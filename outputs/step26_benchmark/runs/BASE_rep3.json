@@ -1,0 +1,19 @@
+{
+  "config": "BASE",
+  "candidate": "BASE",
+  "months": 0,
+  "feature_set": "BASE",
+  "train_rows": 0,
+  "expected_mae": 0.6701838337484535,
+  "model_signature": "4e4a17799f5cddf294f05414bf7245c0205de9f563d88ade531ce7de5937a7db",
+  "fit_s": 0.0,
+  "predict_s": 0.0007535000040661544,
+  "fit_peak_mib": null,
+  "predict_peak_mib": 159.56640625,
+  "peak_mib": 159.56640625,
+  "benchmark_mae": 0.6701838337484535,
+  "test_rows": 366962,
+  "repeat": 3,
+  "protocol": "41930c699b85433bba88f67ce8d24fea56cde2edd89835a2d45e7f499bbadb1a",
+  "completed_utc": "2026-12-17T20:47:52.654815+00:00"
+}

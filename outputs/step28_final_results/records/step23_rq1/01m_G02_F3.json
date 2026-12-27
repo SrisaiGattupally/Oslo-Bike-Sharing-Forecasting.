@@ -1,0 +1,17 @@
+{
+  "signature": "e75b372b457cdb464e851ba222c4d8431ce8fd64e4cddf2c3e21450591f8a6e3",
+  "metrics": {
+    "model": "hist_gradient_boosting",
+    "candidate": "G02",
+    "months": 1,
+    "train_rows": 186744,
+    "first_fit_s": 5.992638200000329,
+    "first_predict_s": 4.639056500000152,
+    "MAE": 0.597846952124727,
+    "RMSE": 0.9856528204816499,
+    "station_MAE": 0.5978469521247273,
+    "MASE": 0.7804593328006313,
+    "test_rows": 366962,
+    "MASE_stations": 251
+  }
+}

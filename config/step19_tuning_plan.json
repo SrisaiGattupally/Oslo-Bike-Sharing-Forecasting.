@@ -1,0 +1,630 @@
+{
+  "candidates": {
+    "G01": {
+      "model": "hist_gradient_boosting",
+      "parameters": {
+        "categorical_features": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "early_stopping": false,
+        "interaction_cst": null,
+        "l2_regularization": 1.0,
+        "learning_rate": 0.1,
+        "loss": "poisson",
+        "max_bins": 255,
+        "max_depth": null,
+        "max_features": 1.0,
+        "max_iter": 100,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 20,
+        "monotonic_cst": null,
+        "n_iter_no_change": 10,
+        "quantile": null,
+        "random_state": 42,
+        "scoring": "loss",
+        "tol": 1e-07,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    "G02": {
+      "model": "hist_gradient_boosting",
+      "parameters": {
+        "categorical_features": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "early_stopping": false,
+        "interaction_cst": null,
+        "l2_regularization": 1.0,
+        "learning_rate": 0.1,
+        "loss": "poisson",
+        "max_bins": 255,
+        "max_depth": null,
+        "max_features": 1.0,
+        "max_iter": 100,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 20,
+        "monotonic_cst": null,
+        "n_iter_no_change": 10,
+        "quantile": null,
+        "random_state": 42,
+        "scoring": "loss",
+        "tol": 1e-07,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    "G03": {
+      "model": "hist_gradient_boosting",
+      "parameters": {
+        "categorical_features": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "early_stopping": false,
+        "interaction_cst": null,
+        "l2_regularization": 1.0,
+        "learning_rate": 0.1,
+        "loss": "poisson",
+        "max_bins": 255,
+        "max_depth": null,
+        "max_features": 1.0,
+        "max_iter": 200,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 20,
+        "monotonic_cst": null,
+        "n_iter_no_change": 10,
+        "quantile": null,
+        "random_state": 42,
+        "scoring": "loss",
+        "tol": 1e-07,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    "G04": {
+      "model": "hist_gradient_boosting",
+      "parameters": {
+        "categorical_features": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "early_stopping": false,
+        "interaction_cst": null,
+        "l2_regularization": 1.0,
+        "learning_rate": 0.1,
+        "loss": "poisson",
+        "max_bins": 255,
+        "max_depth": null,
+        "max_features": 1.0,
+        "max_iter": 200,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 20,
+        "monotonic_cst": null,
+        "n_iter_no_change": 10,
+        "quantile": null,
+        "random_state": 42,
+        "scoring": "loss",
+        "tol": 1e-07,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    "G05": {
+      "model": "hist_gradient_boosting",
+      "parameters": {
+        "categorical_features": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "early_stopping": false,
+        "interaction_cst": null,
+        "l2_regularization": 1.0,
+        "learning_rate": 0.1,
+        "loss": "poisson",
+        "max_bins": 255,
+        "max_depth": null,
+        "max_features": 1.0,
+        "max_iter": 300,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 20,
+        "monotonic_cst": null,
+        "n_iter_no_change": 10,
+        "quantile": null,
+        "random_state": 42,
+        "scoring": "loss",
+        "tol": 1e-07,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    "G06": {
+      "model": "hist_gradient_boosting",
+      "parameters": {
+        "categorical_features": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "early_stopping": false,
+        "interaction_cst": null,
+        "l2_regularization": 1.0,
+        "learning_rate": 0.1,
+        "loss": "poisson",
+        "max_bins": 255,
+        "max_depth": null,
+        "max_features": 1.0,
+        "max_iter": 300,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 20,
+        "monotonic_cst": null,
+        "n_iter_no_change": 10,
+        "quantile": null,
+        "random_state": 42,
+        "scoring": "loss",
+        "tol": 1e-07,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    "P01": {
+      "model": "poisson",
+      "parameters": {
+        "alpha": 0.0001,
+        "fit_intercept": true,
+        "max_iter": 1000,
+        "solver": "lbfgs",
+        "tol": 1e-05,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    "P02": {
+      "model": "poisson",
+      "parameters": {
+        "alpha": 0.001,
+        "fit_intercept": true,
+        "max_iter": 1000,
+        "solver": "lbfgs",
+        "tol": 1e-05,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    "P03": {
+      "model": "poisson",
+      "parameters": {
+        "alpha": 0.01,
+        "fit_intercept": true,
+        "max_iter": 1000,
+        "solver": "lbfgs",
+        "tol": 1e-05,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    "P04": {
+      "model": "poisson",
+      "parameters": {
+        "alpha": 0.1,
+        "fit_intercept": true,
+        "max_iter": 1000,
+        "solver": "lbfgs",
+        "tol": 1e-05,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    "P05": {
+      "model": "poisson",
+      "parameters": {
+        "alpha": 1.0,
+        "fit_intercept": true,
+        "max_iter": 1000,
+        "solver": "lbfgs",
+        "tol": 1e-05,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    "P06": {
+      "model": "poisson",
+      "parameters": {
+        "alpha": 10.0,
+        "fit_intercept": true,
+        "max_iter": 1000,
+        "solver": "lbfgs",
+        "tol": 1e-05,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    "R01": {
+      "model": "random_forest",
+      "parameters": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "criterion": "poisson",
+        "max_depth": 8,
+        "max_features": "sqrt",
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 10,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 100,
+        "n_jobs": 1,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    "R02": {
+      "model": "random_forest",
+      "parameters": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "criterion": "poisson",
+        "max_depth": 8,
+        "max_features": 0.25,
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 10,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 100,
+        "n_jobs": 1,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    "R03": {
+      "model": "random_forest",
+      "parameters": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "criterion": "poisson",
+        "max_depth": 12,
+        "max_features": "sqrt",
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 10,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 100,
+        "n_jobs": 1,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    "R04": {
+      "model": "random_forest",
+      "parameters": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "criterion": "poisson",
+        "max_depth": 12,
+        "max_features": 0.25,
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 10,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 100,
+        "n_jobs": 1,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    "R05": {
+      "model": "random_forest",
+      "parameters": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "criterion": "poisson",
+        "max_depth": 16,
+        "max_features": "sqrt",
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 10,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 100,
+        "n_jobs": 1,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    "R06": {
+      "model": "random_forest",
+      "parameters": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "criterion": "poisson",
+        "max_depth": 16,
+        "max_features": 0.25,
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 10,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 100,
+        "n_jobs": 1,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+      }
+    }
+  },
+  "feature_group": "F3",
+  "feature_summary_sha256": "ac24ed86027730fddf6bbaaeb1726991446fd2a2ed11d27741179b0512d872a6",
+  "scope": "Validation only; no September-October final-test scores",
+  "selection": "One candidate per model: lowest equally weighted mean MAE over all nine splits; exact ties by candidate ID",
+  "software": {
+    "duckdb": "1.5.6",
+    "joblib": "1.6.0",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "python": "3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)]",
+    "scipy": "1.18.1",
+    "sklearn": "1.9.1",
+    "threadpoolctl": "3.7.0"
+  },
+  "splits": [
+    {
+      "cohort_id": "2025-06",
+      "eligible_stations": 254,
+      "evaluation_calendar_hours_per_station": 720,
+      "evaluation_months": [
+        "2025-06"
+      ],
+      "evaluation_rows_before_feature_checks": 182880,
+      "forecast_end_local_exclusive": "2025-07-01T00:00:00+02:00",
+      "forecast_end_utc_exclusive": "2025-06-30T22:00:00+00:00",
+      "forecast_start_local": "2025-06-01T00:00:00+02:00",
+      "forecast_start_utc": "2025-05-31T22:00:00+00:00",
+      "purpose": "Validation",
+      "split_id": "2025-06_01m",
+      "training_calendar_hours_per_station": 744,
+      "training_history_months": 1,
+      "training_months": [
+        "2025-05"
+      ],
+      "training_rows_before_feature_checks": 188976
+    },
+    {
+      "cohort_id": "2025-06",
+      "eligible_stations": 254,
+      "evaluation_calendar_hours_per_station": 720,
+      "evaluation_months": [
+        "2025-06"
+      ],
+      "evaluation_rows_before_feature_checks": 182880,
+      "forecast_end_local_exclusive": "2025-07-01T00:00:00+02:00",
+      "forecast_end_utc_exclusive": "2025-06-30T22:00:00+00:00",
+      "forecast_start_local": "2025-06-01T00:00:00+02:00",
+      "forecast_start_utc": "2025-05-31T22:00:00+00:00",
+      "purpose": "Validation",
+      "split_id": "2025-06_03m",
+      "training_calendar_hours_per_station": 2209,
+      "training_history_months": 3,
+      "training_months": [
+        "2024-10",
+        "2025-04",
+        "2025-05"
+      ],
+      "training_rows_before_feature_checks": 561086
+    },
+    {
+      "cohort_id": "2025-06",
+      "eligible_stations": 254,
+      "evaluation_calendar_hours_per_station": 720,
+      "evaluation_months": [
+        "2025-06"
+      ],
+      "evaluation_rows_before_feature_checks": 182880,
+      "forecast_end_local_exclusive": "2025-07-01T00:00:00+02:00",
+      "forecast_end_utc_exclusive": "2025-06-30T22:00:00+00:00",
+      "forecast_start_local": "2025-06-01T00:00:00+02:00",
+      "forecast_start_utc": "2025-05-31T22:00:00+00:00",
+      "purpose": "Validation",
+      "split_id": "2025-06_06m",
+      "training_calendar_hours_per_station": 4417,
+      "training_history_months": 6,
+      "training_months": [
+        "2024-07",
+        "2024-08",
+        "2024-09",
+        "2024-10",
+        "2025-04",
+        "2025-05"
+      ],
+      "training_rows_before_feature_checks": 1121918
+    },
+    {
+      "cohort_id": "2025-07",
+      "eligible_stations": 253,
+      "evaluation_calendar_hours_per_station": 744,
+      "evaluation_months": [
+        "2025-07"
+      ],
+      "evaluation_rows_before_feature_checks": 188232,
+      "forecast_end_local_exclusive": "2025-08-01T00:00:00+02:00",
+      "forecast_end_utc_exclusive": "2025-07-31T22:00:00+00:00",
+      "forecast_start_local": "2025-07-01T00:00:00+02:00",
+      "forecast_start_utc": "2025-06-30T22:00:00+00:00",
+      "purpose": "Validation",
+      "split_id": "2025-07_01m",
+      "training_calendar_hours_per_station": 720,
+      "training_history_months": 1,
+      "training_months": [
+        "2025-06"
+      ],
+      "training_rows_before_feature_checks": 182160
+    },
+    {
+      "cohort_id": "2025-07",
+      "eligible_stations": 253,
+      "evaluation_calendar_hours_per_station": 744,
+      "evaluation_months": [
+        "2025-07"
+      ],
+      "evaluation_rows_before_feature_checks": 188232,
+      "forecast_end_local_exclusive": "2025-08-01T00:00:00+02:00",
+      "forecast_end_utc_exclusive": "2025-07-31T22:00:00+00:00",
+      "forecast_start_local": "2025-07-01T00:00:00+02:00",
+      "forecast_start_utc": "2025-06-30T22:00:00+00:00",
+      "purpose": "Validation",
+      "split_id": "2025-07_03m",
+      "training_calendar_hours_per_station": 2184,
+      "training_history_months": 3,
+      "training_months": [
+        "2025-04",
+        "2025-05",
+        "2025-06"
+      ],
+      "training_rows_before_feature_checks": 552552
+    },
+    {
+      "cohort_id": "2025-07",
+      "eligible_stations": 253,
+      "evaluation_calendar_hours_per_station": 744,
+      "evaluation_months": [
+        "2025-07"
+      ],
+      "evaluation_rows_before_feature_checks": 188232,
+      "forecast_end_local_exclusive": "2025-08-01T00:00:00+02:00",
+      "forecast_end_utc_exclusive": "2025-07-31T22:00:00+00:00",
+      "forecast_start_local": "2025-07-01T00:00:00+02:00",
+      "forecast_start_utc": "2025-06-30T22:00:00+00:00",
+      "purpose": "Validation",
+      "split_id": "2025-07_06m",
+      "training_calendar_hours_per_station": 4393,
+      "training_history_months": 6,
+      "training_months": [
+        "2024-08",
+        "2024-09",
+        "2024-10",
+        "2025-04",
+        "2025-05",
+        "2025-06"
+      ],
+      "training_rows_before_feature_checks": 1111429
+    },
+    {
+      "cohort_id": "2025-08",
+      "eligible_stations": 253,
+      "evaluation_calendar_hours_per_station": 744,
+      "evaluation_months": [
+        "2025-08"
+      ],
+      "evaluation_rows_before_feature_checks": 188232,
+      "forecast_end_local_exclusive": "2025-09-01T00:00:00+02:00",
+      "forecast_end_utc_exclusive": "2025-08-31T22:00:00+00:00",
+      "forecast_start_local": "2025-08-01T00:00:00+02:00",
+      "forecast_start_utc": "2025-07-31T22:00:00+00:00",
+      "purpose": "Validation",
+      "split_id": "2025-08_01m",
+      "training_calendar_hours_per_station": 744,
+      "training_history_months": 1,
+      "training_months": [
+        "2025-07"
+      ],
+      "training_rows_before_feature_checks": 188232
+    },
+    {
+      "cohort_id": "2025-08",
+      "eligible_stations": 253,
+      "evaluation_calendar_hours_per_station": 744,
+      "evaluation_months": [
+        "2025-08"
+      ],
+      "evaluation_rows_before_feature_checks": 188232,
+      "forecast_end_local_exclusive": "2025-09-01T00:00:00+02:00",
+      "forecast_end_utc_exclusive": "2025-08-31T22:00:00+00:00",
+      "forecast_start_local": "2025-08-01T00:00:00+02:00",
+      "forecast_start_utc": "2025-07-31T22:00:00+00:00",
+      "purpose": "Validation",
+      "split_id": "2025-08_03m",
+      "training_calendar_hours_per_station": 2208,
+      "training_history_months": 3,
+      "training_months": [
+        "2025-05",
+        "2025-06",
+        "2025-07"
+      ],
+      "training_rows_before_feature_checks": 558624
+    },
+    {
+      "cohort_id": "2025-08",
+      "eligible_stations": 253,
+      "evaluation_calendar_hours_per_station": 744,
+      "evaluation_months": [
+        "2025-08"
+      ],
+      "evaluation_rows_before_feature_checks": 188232,
+      "forecast_end_local_exclusive": "2025-09-01T00:00:00+02:00",
+      "forecast_end_utc_exclusive": "2025-08-31T22:00:00+00:00",
+      "forecast_start_local": "2025-08-01T00:00:00+02:00",
+      "forecast_start_utc": "2025-07-31T22:00:00+00:00",
+      "purpose": "Validation",
+      "split_id": "2025-08_06m",
+      "training_calendar_hours_per_station": 4393,
+      "training_history_months": 6,
+      "training_months": [
+        "2024-09",
+        "2024-10",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07"
+      ],
+      "training_rows_before_feature_checks": 1111429
+    }
+  ],
+  "step16_sha256": "b641635b264a26daed1f9f411116773cf5cd95e8075a7b4d463fcf1f163c27fb",
+  "templates_sha256": "e604dfba3ec0f77cda8c2aafbbaf875aaff086d1d975eba36e047e4b4b920eac",
+  "threads": 1,
+  "version": "step19_v1"
+}

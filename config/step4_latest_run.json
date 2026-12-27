@@ -1,0 +1,7 @@
+{
+  "run_id": "20261021T074910Z_a00ce8",
+  "environment_file": "config/environment_20261021T074910Z_a00ce8.json",
+  "requirements_file": "config/requirements_20261021T074910Z_a00ce8.txt",
+  "sample_saved": true,
+  "parquet_sha256": "ea78fefce91f95e4e945c275f4df6b6b030ff316f6020094c3efe14f0341b3f6"
+}

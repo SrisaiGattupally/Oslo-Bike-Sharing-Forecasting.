@@ -1,0 +1,11 @@
+Measure,Value
+Stations,251.0
+Local calendar days,367.0
+Station-hour rows,2211059.0
+Recorded departures,1623831.0
+Zero-departure station-hours,1452365.0
+Zero-departure station-hours (%),65.68639733268085
+Mean departures per station-hour,0.7344132381813421
+Median departures per station-hour,0.0
+95th percentile departures per station-hour,4.0
+Maximum departures in one station-hour,38.0

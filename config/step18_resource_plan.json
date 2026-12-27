@@ -1,0 +1,38 @@
+{
+  "aggregation": "Median times and largest observed RSS peaks across three fresh processes",
+  "compute_threads": 1,
+  "hardware": {
+    "architecture": "AMD64",
+    "logical_cpus": 8,
+    "physical_cpus": 4,
+    "processor": "Intel64 Family 6 Model 126 Stepping 5, GenuineIntel",
+    "system": "Windows-11-10.0.26300-SP0",
+    "total_ram_bytes": 8266665984
+  },
+  "input_sha256": "99957a496da44b2c8fa91448d1a7cd44307aa7a2b61b509ccbd912c56f202058",
+  "memory": "Process RSS sampled every 0.01 seconds during fit/predict; includes Python and loaded inputs; brief peaks may be missed",
+  "prediction_batch_rows": 182880,
+  "repeats": 3,
+  "scope": "Initial May-to-June model trial, not final tuned configurations",
+  "software": {
+    "duckdb": "1.5.6",
+    "joblib": "1.6.0",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "psutil": "7.2.2",
+    "python": "3.14.0",
+    "scipy": "1.18.1",
+    "sklearn": "1.9.1",
+    "threadpoolctl": "3.7.0"
+  },
+  "step17_records": {
+    "hist_gradient_boosting": "0feecb3a4c021b6a5295dd4a07a3e5c98577d17d77b933a1c8c853cd6c7671ed",
+    "poisson": "d768c3f199b3e524de7c20bd15e2e5831b8f4a14a5fd70449eaf744f5362d10e",
+    "random_forest": "407404ef285cb502b49a8f897a088402bf20d836e4c8b4bdd68817fc00443f52"
+  },
+  "templates_sha256": "e604dfba3ec0f77cda8c2aafbbaf875aaff086d1d975eba36e047e4b4b920eac",
+  "timing": "Fit and predict include preprocessing; exclude loading, saving and reload checks",
+  "version": "step18_v1",
+  "warnings": "Log all warnings; deprecation/future API notices alone do not fail numerical checks",
+  "worker_sha256": "7e50c2f9fc57448d09aaabd6981fa91d2a4d9c8a7cf494094d7eb06b1b6f4b14"
+}

@@ -1,0 +1,25 @@
+{
+  "protocol": "step26c_v1",
+  "model_threads": 1,
+  "repeats": 3,
+  "warmup_rows": 1024,
+  "rss_sample_interval_s": 0.025,
+  "test_sha256": "4e4a17799f5cddf294f05414bf7245c0205de9f563d88ade531ce7de5937a7db",
+  "db_size": 497037312,
+  "db_modified_ns": 1793032491405495600,
+  "machine": "7cc55ac8babb1d6c",
+  "cpu": "Intel(R) Core(TM) i5-1035G1 CPU @ 1.00GHz",
+  "ram_mib": 7884,
+  "os": "Windows-11-10.0.26300-SP0",
+  "python": "3.14.0",
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "duckdb": "1.5.6",
+    "joblib": "1.6.0",
+    "psutil": "7.2.2",
+    "threadpoolctl": "3.7.0"
+  }
+}

@@ -1,0 +1,5 @@
+feature_group,features,numeric_columns,categorical_columns,histgb_categorical_indices
+F0,lag_1h; lag_1d; lag_1w; mean_24h,lag_1h; lag_1d; lag_1w; mean_24h,,
+F1,lag_1h; lag_1d; lag_1w; mean_24h; hour; weekday; month; is_weekend; is_public_holiday,lag_1h; lag_1d; lag_1w; mean_24h; is_weekend; is_public_holiday,hour; weekday; month,6; 7; 8
+F2,lag_1h; lag_1d; lag_1w; mean_24h; hour; weekday; month; is_weekend; is_public_holiday; temperature_c; precipitation_mm; wind_speed_ms,lag_1h; lag_1d; lag_1w; mean_24h; is_weekend; is_public_holiday; temperature_c; precipitation_mm; wind_speed_ms,hour; weekday; month,9; 10; 11
+F3,lag_1h; lag_1d; lag_1w; mean_24h; hour; weekday; month; is_weekend; is_public_holiday; temperature_c; precipitation_mm; wind_speed_ms; station_id; latitude; longitude,lag_1h; lag_1d; lag_1w; mean_24h; is_weekend; is_public_holiday; temperature_c; precipitation_mm; wind_speed_ms; latitude; longitude,hour; weekday; month; station_id,11; 12; 13; 14

@@ -1,0 +1,28 @@
+{
+  "files": {
+    "outputs/predictions/step16_seasonal_naive_2025-06.parquet": "1fab4c495f78d79fc0cf4b03f79b20ca23cf98cbb2b92266906d74b1fae98cf4",
+    "outputs/predictions/step16_seasonal_naive_2025-07.parquet": "2eca37e7f560605bda5d2f5d006a08fcfa2a4630c26579eeb718560e6a2e902b",
+    "outputs/predictions/step16_seasonal_naive_2025-08.parquet": "6f7344cb3ab63e4a8843297cc2f15488e148be597db655fbafa5a3c84d118ee7",
+    "outputs/tables/step16_baseline_scores.csv": "82a0f04da241856870e91b39112fe2a35faee88b9963673fdaa653208f9d5c81",
+    "outputs/tables/step16_checks.csv": "99a3a3e0391956ade46b0bfa1756090ce915eacdbcd4f6905782761667cfc34e",
+    "outputs/tables/step16_mase_scales.csv": "18eca3544e6ebfe6ed74999b43af768ddfb46a82684fe8941e9919d785835a70",
+    "outputs/tables/step16_prediction_example.csv": "82d211ee79b61cfb2cf085feb929ccccca9549caa01599efd8ac762e52200987",
+    "outputs/tables/step16_station_scores.csv": "138fea67bfec2fe750ad8f928ccaa4cde7ad66324348bab63c4a90f088c70ab8"
+  },
+  "policy": {
+    "MAE_RMSE": "Pool errors over all eligible station-hours within each validation month",
+    "MASE_aggregation": "Mean of station MAE divided by its own historical denominator; exclude zero or unavailable denominators from MASE only",
+    "MASE_reference": "For each origin and station, all valid weekly pairs in selected months strictly before that origin",
+    "benchmark": "Same station and local hour seven calendar days earlier; use saved lag_1w",
+    "evaluation": "June-August 2025 only; common feature_ready rows and origin-specific stations",
+    "final_test": "Not scored in Step 16",
+    "software": {
+      "duckdb": "1.5.6",
+      "numpy": "2.5.4",
+      "pandas": "3.0.6"
+    },
+    "step14_sha256": "710791cd6ac69d276fbec4c463e5656c95f9d7611695290d89086dbe81b4c315",
+    "step15_sha256": "1e066699ad94543ba6d24f48ce90da45cd2fd2accfeb1b80689e8c771620cc65",
+    "version": "step16_v1"
+  }
+}

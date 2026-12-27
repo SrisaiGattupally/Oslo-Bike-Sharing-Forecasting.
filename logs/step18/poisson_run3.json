@@ -1,0 +1,23 @@
+{
+  "fit_peak_rss_mib": 320.671875,
+  "fit_samples": 38,
+  "fit_seconds": 0.6958344000158831,
+  "fit_start_rss_mib": 215.1640625,
+  "maximum_refit_difference": 0.0,
+  "maximum_reload_difference": 0.0,
+  "model": "poisson",
+  "model_file_mib": 0.004996299743652344,
+  "plan_sha256": "244aca6144fae04d912de1ce7a39a06fb5e0267725dc5e55af7d0b90611f3131",
+  "predict_peak_rss_mib": 315.03515625,
+  "predict_samples": 19,
+  "predict_seconds": 0.34347950003575534,
+  "predict_start_rss_mib": 220.70703125,
+  "prediction_rows": 182880,
+  "refit_matches": true,
+  "reload_matches": true,
+  "repeat": 3,
+  "review_warnings": "",
+  "status": "PASS",
+  "training_rows": 188976,
+  "warnings": ""
+}

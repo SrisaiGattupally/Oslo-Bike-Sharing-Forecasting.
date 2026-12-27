@@ -1,0 +1,17 @@
+{
+  "signature": "d6c5bee34d25bb09e1772db965444c7c7e51a503d13400768dd5160f70882e87",
+  "metrics": {
+    "model": "poisson",
+    "candidate": "P01",
+    "months": 3,
+    "train_rows": 554208,
+    "first_fit_s": 19.2136773000002,
+    "first_predict_s": 0.9432468999993944,
+    "MAE": 0.607897626553541,
+    "RMSE": 1.0238233402518395,
+    "station_MAE": 0.6078976265535407,
+    "MASE": 0.8036282192559278,
+    "test_rows": 366962,
+    "MASE_stations": 251
+  }
+}

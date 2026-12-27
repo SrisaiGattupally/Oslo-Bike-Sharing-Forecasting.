@@ -1,0 +1,27 @@
+split_id,purpose,part,stations,rows_before,rows_ready,rows_excluded,missing_week_history,clock_change_exclusions
+2025-06_01m,Validation,Training,254,188976,188976,0,0,0
+2025-06_01m,Validation,Evaluation,254,182880,182880,0,0,0
+2025-06_03m,Validation,Training,254,561086,517652,43434,42672,762
+2025-06_03m,Validation,Evaluation,254,182880,182880,0,0,0
+2025-06_06m,Validation,Training,254,1121918,1078484,43434,42672,762
+2025-06_06m,Validation,Evaluation,254,182880,182880,0,0,0
+2025-07_01m,Validation,Training,253,182160,182160,0,0,0
+2025-07_01m,Validation,Evaluation,253,188232,188232,0,0,0
+2025-07_03m,Validation,Training,253,552552,510048,42504,42504,0
+2025-07_03m,Validation,Evaluation,253,188232,188232,0,0,0
+2025-07_06m,Validation,Training,253,1111429,1068166,43263,42504,759
+2025-07_06m,Validation,Evaluation,253,188232,188232,0,0,0
+2025-08_01m,Validation,Training,253,188232,188232,0,0,0
+2025-08_01m,Validation,Evaluation,253,188232,188232,0,0,0
+2025-08_03m,Validation,Training,253,558624,558624,0,0,0
+2025-08_03m,Validation,Evaluation,253,188232,188232,0,0,0
+2025-08_06m,Validation,Training,253,1111429,1068166,43263,42504,759
+2025-08_06m,Validation,Evaluation,253,188232,188232,0,0,0
+2025-09_01m,Final test,Training,251,186744,186744,0,0,0
+2025-09_01m,Final test,Evaluation,251,367715,366962,753,0,753
+2025-09_03m,Final test,Training,251,554208,554208,0,0,0
+2025-09_03m,Final test,Evaluation,251,367715,366962,753,0,753
+2025-09_06m,Final test,Training,251,1108667,1065746,42921,42168,753
+2025-09_06m,Final test,Evaluation,251,367715,366962,753,0,753
+2025-09_12m,Final test,Training,251,2211059,2125970,85089,84336,753
+2025-09_12m,Final test,Evaluation,251,367715,366962,753,0,753

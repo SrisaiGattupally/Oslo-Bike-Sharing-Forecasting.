@@ -1,0 +1,168 @@
+{
+  "specification": {
+    "check_scope": "Preprocessing compatibility only: May training inputs and 256 June input rows; no forecast model fitted",
+    "fit_rule": "Clone a template and fit it only on that experiment's training rows; never fit or refit on validation or test rows",
+    "groups": {
+      "F0": {
+        "categorical": [],
+        "features": [
+          "lag_1h",
+          "lag_1d",
+          "lag_1w",
+          "mean_24h"
+        ],
+        "histgb_categorical_indices": [],
+        "numeric": [
+          "lag_1h",
+          "lag_1d",
+          "lag_1w",
+          "mean_24h"
+        ]
+      },
+      "F1": {
+        "categorical": [
+          "hour",
+          "weekday",
+          "month"
+        ],
+        "features": [
+          "lag_1h",
+          "lag_1d",
+          "lag_1w",
+          "mean_24h",
+          "hour",
+          "weekday",
+          "month",
+          "is_weekend",
+          "is_public_holiday"
+        ],
+        "histgb_categorical_indices": [
+          6,
+          7,
+          8
+        ],
+        "numeric": [
+          "lag_1h",
+          "lag_1d",
+          "lag_1w",
+          "mean_24h",
+          "is_weekend",
+          "is_public_holiday"
+        ]
+      },
+      "F2": {
+        "categorical": [
+          "hour",
+          "weekday",
+          "month"
+        ],
+        "features": [
+          "lag_1h",
+          "lag_1d",
+          "lag_1w",
+          "mean_24h",
+          "hour",
+          "weekday",
+          "month",
+          "is_weekend",
+          "is_public_holiday",
+          "temperature_c",
+          "precipitation_mm",
+          "wind_speed_ms"
+        ],
+        "histgb_categorical_indices": [
+          9,
+          10,
+          11
+        ],
+        "numeric": [
+          "lag_1h",
+          "lag_1d",
+          "lag_1w",
+          "mean_24h",
+          "is_weekend",
+          "is_public_holiday",
+          "temperature_c",
+          "precipitation_mm",
+          "wind_speed_ms"
+        ]
+      },
+      "F3": {
+        "categorical": [
+          "hour",
+          "weekday",
+          "month",
+          "station_id"
+        ],
+        "features": [
+          "lag_1h",
+          "lag_1d",
+          "lag_1w",
+          "mean_24h",
+          "hour",
+          "weekday",
+          "month",
+          "is_weekend",
+          "is_public_holiday",
+          "temperature_c",
+          "precipitation_mm",
+          "wind_speed_ms",
+          "station_id",
+          "latitude",
+          "longitude"
+        ],
+        "histgb_categorical_indices": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "numeric": [
+          "lag_1h",
+          "lag_1d",
+          "lag_1w",
+          "mean_24h",
+          "is_weekend",
+          "is_public_holiday",
+          "temperature_c",
+          "precipitation_mm",
+          "wind_speed_ms",
+          "latitude",
+          "longitude"
+        ]
+      }
+    },
+    "hist_gradient_boosting": "Unscaled numeric inputs; ordinal category codes with explicit categorical_features indices; max_bins=255",
+    "histgb_indices_note": "Use groups[group_id].histgb_categorical_indices as categorical_features; use None when the list is empty",
+    "missing_rule": "Use feature_ready rows for all models and feature groups; do not fill unavailable lags with zero",
+    "poisson": "StandardScaler on numeric inputs; sparse one-hot encoding of categories",
+    "random_forest": "Unscaled numeric inputs; sparse one-hot encoding of categories",
+    "scaling_note": "Target departures is neither included in inputs nor scaled",
+    "software": {
+      "joblib": "1.6.0",
+      "numpy": "2.5.4",
+      "pandas": "3.0.6",
+      "scipy": "1.18.1",
+      "sklearn": "1.9.1"
+    },
+    "step14_sha256": "710791cd6ac69d276fbec4c463e5656c95f9d7611695290d89086dbe81b4c315",
+    "template_keys": [
+      "hist_gradient_boosting__F0",
+      "hist_gradient_boosting__F1",
+      "hist_gradient_boosting__F2",
+      "hist_gradient_boosting__F3",
+      "poisson__F0",
+      "poisson__F1",
+      "poisson__F2",
+      "poisson__F3",
+      "random_forest__F0",
+      "random_forest__F1",
+      "random_forest__F2",
+      "random_forest__F3"
+    ],
+    "templates_are_unfitted": true,
+    "unseen_categories": "One-hot: all zeros for that feature; histogram: NaN handled as unknown/missing category",
+    "version": "step15_v1"
+  },
+  "template_sha256": "e604dfba3ec0f77cda8c2aafbbaf875aaff086d1d975eba36e047e4b4b920eac"
+}
